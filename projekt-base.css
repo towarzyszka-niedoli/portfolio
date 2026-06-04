@@ -1,0 +1,166 @@
+:root {
+    --project-page-bg: var(--yellow);
+    --project-bg-image: url("tło_projekty.jpg");
+    --project-menu-bg: var(--yellow);
+    --project-container-bg: var(--yellow);
+    --project-container-text: var(--black);
+    --project-media-bg: var(--black);
+    --project-media-text: var(--yellow);
+    --project-info-bg: var(--yellow);
+    --project-info-text: var(--black);
+}
+
+body.page-project-detail {
+    color: var(--project-container-text);
+}
+
+body.page-project-detail::before {
+    background: var(--project-page-bg) var(--project-bg-image) center top / cover no-repeat;
+}
+
+.page-project-detail .top,
+.page-project-detail .wp-footer {
+    background: var(--project-menu-bg);
+}
+
+.page-project-detail .nav a,
+.page-project-detail .wp-footer a {
+    color: var(--black);
+}
+
+.project-detail-page {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(320px, .98fr);
+    gap: clamp(22px, 2vw, 34px);
+    align-items: start;
+    min-height: calc(100vh - 38px);
+}
+
+.project-media-panel,
+.project-info-panel {
+    background: var(--project-container-bg);
+    color: var(--project-container-text);
+}
+
+.project-media-panel {
+    padding: clamp(28px, 3vw, 52px);
+}
+
+.project-info-panel {
+    position: sticky;
+    top: 62px;
+    min-height: min(86vh, 820px);
+    padding: clamp(34px, 4vw, 66px) clamp(28px, 4vw, 58px);
+    background: var(--project-info-bg);
+    color: var(--project-info-text);
+}
+
+.project-back {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: inherit;
+    font-size: clamp(11px, .9vw, 14px);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.project-title {
+    margin: 0 0 clamp(36px, 5vw, 72px);
+    font-size: clamp(34px, 4vw, 64px);
+    line-height: .9;
+    text-transform: uppercase;
+}
+
+.project-title-image {
+    display: block;
+    max-width: 100%;
+    max-height: 190px;
+    margin: 0 0 clamp(36px, 5vw, 72px);
+    object-fit: contain;
+}
+
+.project-meta,
+.project-description {
+    margin: 0 0 clamp(28px, 4vw, 54px);
+    font-size: clamp(14px, 1.7vw, 26px);
+    font-weight: 700;
+    line-height: 1.12;
+}
+
+.project-description {
+    white-space: pre-line;
+}
+
+.media-stack {
+    display: grid;
+    gap: clamp(28px, 3vw, 48px);
+}
+
+.media-box {
+    display: grid;
+    min-height: 220px;
+    padding: clamp(16px, 2vw, 28px);
+    place-items: center;
+    background: var(--project-media-bg);
+    color: var(--project-media-text);
+    font-size: clamp(16px, 1.8vw, 28px);
+    font-weight: 700;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.media-box.hero-media {
+    min-height: clamp(260px, 34vw, 520px);
+}
+
+.media-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(24px, 3vw, 66px);
+}
+
+.media-box img,
+.media-box video,
+.media-box iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 72vh;
+    object-fit: contain;
+}
+
+.media-box iframe {
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+}
+
+.file-list {
+    display: grid;
+    gap: 8px;
+    width: 100%;
+    justify-items: start;
+    text-align: left;
+}
+
+.file-list a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+@media (max-width: 980px) {
+    .project-detail-page {
+        grid-template-columns: 1fr;
+    }
+
+    .project-info-panel {
+        position: relative;
+        top: auto;
+        min-height: 0;
+        order: -1;
+    }
+
+    .media-row {
+        grid-template-columns: 1fr;
+    }
+}

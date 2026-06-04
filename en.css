@@ -1,0 +1,35 @@
+:root {
+    --page-bg: var(--red);
+    --page-text: var(--yellow);
+    --menu-bg: var(--red);
+}
+
+.page-title {
+    color: var(--yellow);
+    background: var(--blue);
+    text-shadow: 3px 3px 0 var(--red);
+}
+
+.en-box {
+    max-width: 760px;
+    padding: clamp(14px, 2.5vw, 28px);
+    background: var(--blue);
+    color: var(--yellow);
+    border: 5px ridge var(--yellow);
+    box-shadow: 7px 7px 0 var(--black);
+    font-size: clamp(12px, 1.1vw, 18px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.en-box p {
+    margin: 0 0 1em;
+}
+
+.en-box p:last-child {
+    margin-bottom: 0;
+}
+
+.en-box a:hover {
+    color: var(--green);
+}

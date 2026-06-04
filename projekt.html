@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projekt - Wiktoria Paszkiewicz</title>
+    <link rel="stylesheet" href="pages.css">
+    <link rel="stylesheet" href="projekt.css">
+</head>
+
+<body class="page-projekt">
+    <header class="top">
+        <div class="category-strip" aria-hidden="true">
+            <span class="cat-eng"></span>
+            <span class="cat-wp"></span>
+            <span class="cat-projekty"></span>
+            <span class="cat-cv"></span>
+            <span class="cat-bio"></span>
+            <span class="cat-manifesto"></span>
+        </div>
+
+        <nav class="nav" aria-label="nawigacja">
+            <a class="nav-eng" href="en.html">eng</a>
+            <a class="nav-wp" href="index.html">wp</a>
+            <a class="nav-projekty" href="projekty.html" aria-current="page">projekty</a>
+            <a class="nav-cv" href="cv.html">cv</a>
+            <a class="nav-bio" href="bio.html">bio</a>
+            <a class="nav-manifesto" href="manifesto.html">manifesto</a>
+        </nav>
+    </header>
+
+    <main>
+        <a class="back-link" href="projekty.html">wróć do projektów</a>
+        <h1 class="page-title" id="project-title">PROJEKT</h1>
+        <section class="project-shell">
+            <p id="project-year">rok do uzupełnienia</p>
+            <p>Tu możesz wkleić opis, zdjęcia, wideo, dokumentację i linki dla wybranego projektu.</p>
+        </section>
+    </main>
+
+    <script>
+        const projects = {
+            "hierofania-tv": ["HIEROFANIA TV", "2026"],
+            "upadek-ikony": ["upadek ikony", "2025"],
+            "i-love-america": ["I love america", "2025"],
+            "moje-martwe-zwierzatka": ["moje martwe zwierzątka", "2025"],
+            "modle-sie-za-konsumpcjoznim": ["modlę się za konsumpcjoznim (12h perfo)", "2025"],
+            "podrecznik-obslugi-sb": ["podręcznik obsługi sb", "2025"],
+            "pato-przedszkole": ["Pato-przedszkole", "2025"],
+            "girls-world": ["girl's world", "2024"],
+            "katharsis": ["katharsis", "2024"],
+            "acconci-aktualizacja": ["acconci_aktualizacja", "2024"],
+            "kontr-komunikat": ["Kontr-komunikat", "2024"],
+            "wesele-y2k": ["Wesele_y2k", "2024"],
+            "morze": ["morze", "2024"],
+            "stratyfikacja": ["Stratyfikacja", "2023"],
+            "corka-takiej-matki": ["córka takiej matki", "2023"],
+            "las": ["las", "2023"],
+            "chaos": ["chaos", "2023"],
+            "designair": ["designAIR", "2023"],
+            "kibol": ["kibol", "2023"],
+            "robaki": ["robaki", "2023"],
+            "rokitnik": ["rokitnik", "2023"]
+        };
+
+        const slug = window.location.hash.replace("#", "");
+        const current = projects[slug] || ["PROJEKT", "rok do uzupełnienia"];
+        document.getElementById("project-title").textContent = current[0];
+        document.getElementById("project-year").textContent = current[1];
+        document.title = `${current[0]} - Wiktoria Paszkiewicz`;
+    </script>
+
+    <section class="background-reveal" aria-label="tlo strony"></section>
+
+    <footer class="wp-footer">
+        <a href="index.html">wp</a>
+    </footer>
+</body>
+
+</html>

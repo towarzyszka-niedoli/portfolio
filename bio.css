@@ -1,0 +1,93 @@
+:root {
+    --page-bg: var(--pink);
+    --page-text: var(--black);
+    --menu-bg: var(--pink);
+    --page-bg-image: url("tło_bio.jpg");
+}
+
+.bio-page {
+    min-height: calc(100vh - 38px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 33%);
+    gap: clamp(24px, 3vw, 52px);
+    align-items: center;
+}
+
+.bio-text {
+    min-height: min(76vh, 704px);
+    padding: clamp(28px, 5vw, 74px);
+    background: var(--pink);
+    color: var(--black);
+}
+
+.bio-text h1 {
+    margin: 0 0 26px;
+    font-size: clamp(26px, 3vw, 42px);
+    line-height: .85;
+}
+
+.bio-copy {
+    max-width: 760px;
+}
+
+.bio-copy p {
+    margin: 0;
+    font-size: clamp(12px, 1.08vw, 18px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.bio-copy p + p {
+    margin-top: 12px;
+}
+
+.contact-card {
+    align-self: center;
+    display: grid;
+    justify-items: center;
+    padding: clamp(24px, 3vw, 34px);
+    background: white;
+    color: var(--black);
+    text-align: center;
+}
+
+.contact-photo {
+    width: min(460px, 100%);
+    aspect-ratio: 1 / 1.04;
+    overflow: hidden;
+}
+
+.contact-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contact-card h2 {
+    margin: 10px 0 22px;
+    font-size: clamp(28px, 2.8vw, 42px);
+    line-height: .85;
+}
+
+.contact-card p {
+    margin: 0;
+    font-size: clamp(12px, .95vw, 16px);
+    font-weight: 700;
+    line-height: 1.05;
+}
+
+.contact-card a:hover {
+    color: var(--pink);
+}
+
+@media (max-width: 900px) {
+    .bio-page {
+        min-height: 0;
+        grid-template-columns: 1fr;
+    }
+
+    .bio-text {
+        min-height: 45vh;
+    }
+}

@@ -1,0 +1,418 @@
+:root {
+    --red: #ff0b05;
+    --blue: #1f00ff;
+    --yellow: #fff600;
+    --black: #000000;
+    --pink: #ff00c8;
+    --green: #48ff00;
+    --orange: #f04b12;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    color: var(--yellow);
+    font-family: "Courier New", Courier, monospace;
+    background-color: var(--black);
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 38px;
+    bottom: 0;
+    z-index: -1;
+    background: url("index_materiały/tło.jpg") center top / cover no-repeat;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.top {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--blue);
+}
+
+.category-strip,
+.nav {
+    display: grid;
+    grid-template-columns: 16% 17.2% 16.8% 17.3% 17.1% 15.6%;
+}
+
+.category-strip {
+    height: 14px;
+}
+
+.cat-eng {
+    background: var(--red);
+}
+
+.cat-wp {
+    background: var(--blue);
+}
+
+.cat-projekty {
+    background: var(--yellow);
+}
+
+.cat-cv {
+    background: var(--black);
+}
+
+.cat-bio {
+    background: var(--pink);
+}
+
+.cat-manifesto {
+    background: var(--green);
+}
+
+.nav {
+    height: 24px;
+    align-items: center;
+    overflow: hidden;
+}
+
+.nav a {
+    color: var(--yellow);
+    font-size: clamp(11px, 1.08vw, 18px);
+    font-weight: 700;
+    line-height: .8;
+    text-align: center;
+    text-shadow: none;
+}
+
+.nav a:hover,
+.nav a[aria-current="page"] {
+    filter: none;
+    background: transparent;
+    color: var(--yellow);
+}
+
+.stage {
+    position: relative;
+    width: 100vw;
+    height: calc(100vh - 38px);
+    min-height: 520px;
+    overflow: hidden;
+}
+
+.left-column {
+    position: absolute;
+    left: 2.8vw;
+    top: 4.8%;
+    width: 28.7vw;
+    height: 90.5%;
+}
+
+.cross-link {
+    position: absolute;
+    left: -3%;
+    top: 8%;
+    width: 108%;
+    height: 78%;
+    display: block;
+}
+
+.cross {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.hierofania-badge {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: block;
+    width: 94%;
+    max-width: 490px;
+    padding: 0;
+    background: var(--black);
+    border: 0;
+    box-shadow: 0 0 0 .13vw var(--blue);
+    text-align: center;
+}
+
+.hierofania-badge img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hierofania-napis {
+    margin: 0;
+}
+
+.home-panel {
+    position: absolute;
+    top: 4.8%;
+    right: 3.25vw;
+    width: 65.2vw;
+    height: 90.5%;
+    min-width: 560px;
+    background: var(--blue);
+    overflow: hidden;
+}
+
+.name-image {
+    position: absolute;
+    left: 1.5%;
+    top: 3%;
+    width: 96.8%;
+    height: 12%;
+    display: grid;
+    place-items: center;
+}
+
+.name-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.name-image:hover .name-normal {
+    content: url("index_materiały/imie_nazwisko_po.png");
+}
+
+.name-fallback {
+    color: var(--red);
+    font-size: clamp(24px, 3.2vw, 54px);
+    font-weight: 700;
+    line-height: .9;
+    text-align: center;
+}
+
+.portrait-box {
+    position: absolute;
+    left: 4.8%;
+    top: 23.5%;
+    width: 36.2%;
+    height: 52%;
+    background: transparent;
+}
+
+.portrait-box img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.portrait-box span,
+.project-image > span {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    place-items: center;
+    color: var(--yellow);
+    font-weight: 700;
+    text-align: center;
+}
+
+.hello {
+    position: absolute;
+    left: 43.4%;
+    top: 26%;
+    width: 47%;
+    margin: 0;
+    color: var(--yellow);
+    font-size: clamp(11px, .95vw, 18px);
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+}
+
+.song-play {
+    position: absolute;
+    left: 5.4%;
+    top: 80%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--red);
+    font-family: "Courier New", Courier, monospace;
+    font-size: clamp(10px, .82vw, 15px);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.entertainment {
+    position: absolute;
+    left: 0;
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 4%;
+    padding-top: 0;
+    background: var(--black);
+    color: var(--yellow);
+    font-size: clamp(12px, 1.18vw, 21px);
+    font-weight: 700;
+    line-height: 1.75;
+}
+
+.selected {
+    position: absolute;
+    left: 0;
+    top: 57%;
+    width: 100%;
+    margin: 0;
+    color: var(--red);
+    font-size: clamp(12px, 1.05vw, 18px);
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+}
+
+.featured-projects {
+    position: absolute;
+    left: 45%;
+    right: 6%;
+    top: 64%;
+    bottom: 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14%;
+}
+
+.project-tile {
+    display: grid;
+    grid-template-rows: minmax(0, 86%) minmax(18px, 14%);
+    min-width: 0;
+    min-height: 0;
+    color: var(--yellow);
+    text-align: center;
+}
+
+.project-image {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    min-height: 0;
+    background: transparent;
+    overflow: hidden;
+    padding: 0;
+}
+
+.project-image img {
+    display: block;
+    width: 76%;
+    height: 82%;
+    object-fit: contain;
+}
+
+.project-caption {
+    display: block;
+    align-self: start;
+    color: var(--yellow);
+    font-size: clamp(12px, 1.25vw, 22px);
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 2px 2px 0 var(--blue);
+}
+
+.background-reveal {
+    min-height: 100vh;
+}
+
+.bottom-fire {
+    display: block;
+    width: 100%;
+    height: 78px;
+    object-fit: cover;
+    image-rendering: pixelated;
+}
+
+.wp-footer {
+    min-height: 24px;
+    display: grid;
+    place-items: center;
+    background: var(--blue);
+    border-top: 0;
+}
+
+.wp-footer a {
+    color: var(--yellow);
+    font-size: clamp(11px, 1.08vw, 18px);
+    font-weight: 700;
+    line-height: .85;
+}
+
+.music-button {
+    position: fixed;
+    right: 10px;
+    bottom: 32px;
+    z-index: 30;
+    border: 1px solid var(--yellow);
+    background: var(--blue);
+    color: var(--yellow);
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+@media (max-width: 980px) {
+
+    .category-strip,
+    .nav {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .nav a {
+        font-size: clamp(10px, 3.2vw, 16px);
+    }
+
+    .stage {
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 18px 10px 0;
+    }
+
+    .left-column,
+    .home-panel {
+        position: relative;
+        left: auto;
+        right: auto;
+        top: auto;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .left-column {
+        height: 52vh;
+        min-height: 330px;
+    }
+
+    .home-panel {
+        height: auto;
+        aspect-ratio: 1252 / 1034;
+    }
+
+    .hierofania-badge {
+        width: min(480px, 80vw);
+    }
+}

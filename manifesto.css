@@ -1,0 +1,49 @@
+:root {
+    --page-bg: var(--black);
+    --page-text: var(--black);
+    --menu-bg: var(--green);
+    --page-bg-image: url("index_materiały/flaming.gif");
+}
+
+.manifesto-page {
+    min-height: calc(100vh - 38px);
+    display: grid;
+    align-items: center;
+}
+
+.manifesto-panel {
+    width: min(1120px, 72vw);
+    min-height: min(72vh, 700px);
+    margin: 0 auto;
+    padding: clamp(28px, 5vw, 72px);
+    background: var(--green);
+    color: var(--black);
+}
+
+.manifesto-panel h1 {
+    margin: 0 0 28px;
+    font-size: clamp(28px, 3.4vw, 48px);
+    line-height: .9;
+}
+
+.manifesto-copy {
+    max-width: 820px;
+}
+
+.manifesto-copy p {
+    margin: 0 0 12px;
+    font-size: clamp(12px, 1.05vw, 18px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.manifesto-copy p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+    .manifesto-panel {
+        width: 100%;
+        min-height: 58vh;
+    }
+}

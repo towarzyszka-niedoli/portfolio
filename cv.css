@@ -1,0 +1,104 @@
+:root {
+    --page-bg: white;
+    --page-text: var(--red);
+    --menu-bg: var(--black);
+    --page-bg-image: url("tło_cv.jpg");
+}
+
+.cv-page {
+    width: min(1734px, calc(100% - 72px));
+    padding-top: clamp(44px, 6vw, 92px);
+}
+
+.cv-screen {
+    min-height: calc(100vh - 154px);
+    padding: clamp(44px, 8vw, 120px) clamp(44px, 6vw, 110px);
+    background: var(--black);
+    color: var(--red);
+}
+
+.cv-screen h1 {
+    margin: 0 0 24px;
+    color: var(--red);
+    font-size: clamp(18px, 2vw, 28px);
+    line-height: 1;
+    text-align: center;
+}
+
+.cv-download {
+    display: block;
+    width: fit-content;
+    margin: 0 auto 16px;
+    color: var(--red);
+    font-size: clamp(12px, 1vw, 16px);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.cv-download:hover {
+    color: var(--yellow);
+}
+
+.cv-paper {
+    width: min(1530px, 92%);
+    margin: 0 auto;
+    background: white;
+    color: var(--black);
+}
+
+.cv-band {
+    margin: 0;
+    padding: clamp(12px, 1.8vw, 24px) clamp(26px, 4vw, 100px);
+    color: white;
+    font-size: clamp(13px, 1.15vw, 20px);
+    line-height: 1;
+}
+
+.cv-band-red {
+    background: var(--red);
+}
+
+.cv-band-green {
+    background: var(--green);
+    color: var(--black);
+}
+
+.cv-band-pink {
+    background: var(--pink);
+    color: var(--black);
+}
+
+.cv-text {
+    padding: clamp(16px, 1.8vw, 26px) clamp(26px, 4vw, 100px);
+    font-size: clamp(12px, 1.05vw, 18px);
+    font-weight: 700;
+    line-height: 1.22;
+}
+
+.cv-text p {
+    margin: 0 0 14px;
+}
+
+.cv-text p:last-child {
+    margin-bottom: 0;
+}
+
+.cv-text a {
+    color: var(--red);
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .cv-page {
+        width: min(100% - 24px, 1734px);
+        padding-top: 24px;
+    }
+
+    .cv-screen {
+        padding: 34px 12px;
+    }
+
+    .cv-paper {
+        width: 100%;
+    }
+}
