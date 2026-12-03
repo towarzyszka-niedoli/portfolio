@@ -1,49 +1,40 @@
 :root {
     --page-bg: var(--black);
-    --page-text: var(--black);
+    --page-text: var(--green);
     --menu-bg: var(--green);
     --page-bg-image: url("index_materiały/flaming.gif");
 }
 
-.manifesto-page {
-    min-height: calc(100vh - 38px);
-    display: grid;
-    align-items: center;
+.manifesto-page { position: relative; min-height: calc(100vh - 38px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; overflow: visible; }
+.manifesto-page h1 { margin: 0; color: var(--green); font-size: clamp(28px, 3.4vw, 48px); line-height: .9; }
+.manifesto-panel { position: relative; width: min(1120px, 72vw); height: min(72vh, 700px); min-height: 430px; margin: 0 auto; padding: clamp(28px, 5vw, 72px); overflow: hidden; background: #000; color: var(--green); }
+.manifesto-stage { position: absolute; inset: 0; overflow: hidden; }
+.manifesto-word { position: absolute; left: 0; top: 0; width: min(260px, calc(100vw - 72px)); height: 62px; display: grid; place-items: center; padding: 4px; border: 0; background: transparent; cursor: pointer; touch-action: manipulation; }
+.manifesto-word img { display: block; width: auto; max-width: 100%; height: 38px; object-fit: contain; }
+.manifesto-word:hover, .manifesto-word:focus-visible { filter: drop-shadow(0 0 7px var(--green)); outline: 1px dashed var(--green); outline-offset: 2px; z-index: 2; }
+.manifesto-modal { position: absolute; inset: 0; z-index: 30; pointer-events: none; }
+.manifesto-modal[hidden] { display: none; }
+.manifesto-window { position: absolute; width: fit-content; min-width: 0; max-width: 100%; max-height: 100%; overflow: auto; pointer-events: auto; color: #000; background: var(--green); }
+.window-bar { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 9px; background: var(--green); color: #000; }
+.window-bar h2 { margin: 0; font-size: 13px; line-height: 1; }
+.window-close { width: 22px; height: 22px; flex: 0 0 auto; padding: 0; border: 0; color: #000; background: transparent; font: 700 21px/20px "Courier New", monospace; cursor: pointer; }
+.window-content { padding: 8px 12px 12px; font-size: 12px; font-weight: 700; line-height: 1.28; }
+.window-content p { margin: 0 0 8px; }
+.window-content p:last-child { margin-bottom: 0; }
+.window-content img, .window-content video, .window-content iframe { display: block; width: 100%; max-width: 480px; margin: 8px auto 0; border: 0; }
+.window-content img { max-height: 42vh; object-fit: contain; }
+.window-content video, .window-content iframe { aspect-ratio: 16 / 9; height: auto; background: #000; }
+.window-content .dylan-trigger { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.window-content .dylan-image { max-height: 42vh; }
+.window-content .sound-link { padding: 0; border: 0; color: inherit; background: transparent; font: inherit; text-decoration: underline; cursor: pointer; }
+.window-content a { text-decoration: underline; text-underline-offset: 3px; }
+.window-content a:hover { color: #fff; }
+@media (max-width: 700px) {
+    .manifesto-page { min-height: calc(100svh - 38px); padding: 20px 0; }
+    .manifesto-panel { width: 100%; height: min(68svh, 620px); min-height: 390px; }
+    .manifesto-word { width: min(240px, calc(100vw - 72px)); height: 58px; }
+    .manifesto-window { max-width: 100%; max-height: 100%; }
+    .window-content iframe, .window-content video { max-width: 78vw; }
 }
-
-.manifesto-panel {
-    width: min(1120px, 72vw);
-    min-height: min(72vh, 700px);
-    margin: 0 auto;
-    padding: clamp(28px, 5vw, 72px);
-    background: var(--green);
-    color: var(--black);
-}
-
-.manifesto-panel h1 {
-    margin: 0 0 28px;
-    font-size: clamp(28px, 3.4vw, 48px);
-    line-height: .9;
-}
-
-.manifesto-copy {
-    max-width: 820px;
-}
-
-.manifesto-copy p {
-    margin: 0 0 12px;
-    font-size: clamp(12px, 1.05vw, 18px);
-    font-weight: 700;
-    line-height: 1.25;
-}
-
-.manifesto-copy p:last-child {
-    margin-bottom: 0;
-}
-
-@media (max-width: 900px) {
-    .manifesto-panel {
-        width: 100%;
-        min-height: 58vh;
-    }
-}
+@media (min-width: 701px) and (max-width: 900px) { .manifesto-panel { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .manifesto-word { transition: none; } }

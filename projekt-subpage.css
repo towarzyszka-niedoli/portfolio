@@ -1,0 +1,250 @@
+:root {
+    --yellow: #fff600;
+    --black: #000;
+    --blue: #1f00ff;
+}
+
+body.project-subpage {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--black);
+    font-family: "Courier New", Courier, monospace;
+    background: var(--black) url("projekty/upadek ikony/tło.jpg") center / 100% 100% fixed no-repeat;
+}
+
+body.channel-page {
+    background: var(--blue);
+}
+
+body.channel-page::before {
+    background: var(--blue);
+}
+
+.project-subpage main {
+    width: min(760px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 28px clamp(20px, 3vw, 32px) 48px;
+    background: var(--yellow);
+}
+
+.channel-page main {
+    padding: 0;
+    background: transparent;
+}
+
+.teletext-screen {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background: var(--black);
+    color: var(--yellow);
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 700;
+}
+
+.teletext-header {
+    background: var(--black);
+}
+
+.teletext-header img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.channel-menu {
+    display: grid;
+    gap: 0;
+    padding: 0;
+    background: var(--blue);
+}
+
+.channel-menu a {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2400 / 241;
+    line-height: 0;
+    outline: 0;
+}
+
+.channel-menu a img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.teletext-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0;
+    background: var(--black);
+}
+
+.teletext-notices {
+    line-height: 0;
+}
+
+.teletext-notices img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.teletext-footer a {
+    display: block;
+    align-self: center;
+    width: min(100%, 561px);
+    line-height: 0;
+}
+
+.teletext-footer img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.scenario-page {
+    color: var(--yellow);
+}
+
+.scenario-page main {
+    background: var(--black);
+    color: var(--yellow);
+}
+
+.scenario-page .subpage-back,
+.scenario-page h1,
+.scenario-page h2,
+.scenario-page p {
+    color: var(--yellow);
+}
+
+.scenario-page h1 {
+    margin-bottom: 18px;
+}
+
+.scenario-preview {
+    margin: 28px 0 48px;
+}
+
+.scenario-gallery {
+    display: grid;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.scenario-gallery-one {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.scenario-gallery-two {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.scenario-gallery a {
+    display: block;
+}
+
+.scenario-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.scenario-preview .scenario-pdf {
+    display: block;
+    width: 100%;
+    height: min(78vw, 780px);
+    min-height: 420px;
+    border: 0;
+    background: var(--black);
+}
+
+.scenario-pdf-link {
+    display: block;
+    padding: 16px;
+    color: var(--yellow);
+    text-align: center;
+}
+
+.scenario-pdf-link {
+    text-decoration: underline;
+    text-align: center;
+}
+
+.scenario-back {
+    margin-top: 8px;
+}
+
+.project-subpage h1 {
+    margin: 0 0 28px;
+    font-size: clamp(24px, 3vw, 34px);
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.project-subpage h2 {
+    margin: 28px 0 12px;
+    font-size: clamp(18px, 2.4vw, 26px);
+}
+
+.project-subpage p {
+    font-size: clamp(14px, 1vw, 16px);
+    line-height: 1.5;
+}
+
+.project-subpage a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.subpage-back {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.scenario-list {
+    display: grid;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.scenario-list a {
+    display: block;
+    padding: 12px;
+    background: var(--black);
+    color: var(--yellow);
+    text-decoration: none;
+}
+
+.holy-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.holy-gallery img,
+.mapka-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mapka-image {
+    background: white;
+}
+
+@media (max-width: 600px) {
+    .holy-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .scenario-gallery-one,
+    .scenario-gallery-two {
+        grid-template-columns: 1fr;
+    }
+}

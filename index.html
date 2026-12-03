@@ -82,17 +82,17 @@
 
                         <span hidden>portret.jpg</span>
 
+                        <div class="portrait-caption song-play" role="button" tabindex="0">
+                            piosenka o mnie ▶
+                        </div>
+
                     </div>
 
                     <div class="intro-content">
 
-                        <button class="song-play" type="button">
-                            piosenka o mnie ▶
-                        </button>
-
                         <p class="hello">
                             witam na mojej stronie<br>
-                            jestem artystką intermedialną, dlatego to tak wygląda sr<br> występuję również pod pseudonimem @towarzyszka_niedoli (IG)<br> oraz dj endoMETRIUM (SC)<br> lubię robić wideo a mój pies nazywa się popek 
+                            jestem artystką intermedialną, dlatego to tak wygląda sr<br> występuję również pod pseudonimem <a href="https://www.instagram.com/towarzyszka_niedoli/" target="_blank">@towarzyszka_niedoli (IG)</a><br> oraz <a href="https://soundcloud.com/dj-endo-metrium" target="_blank">dj endoMETRIUM (SC)</a><br> lubię robić wideo a mój pies nazywa się <a href="popek.html">popek</a> 
 			
                         </p>
 
@@ -113,13 +113,9 @@
 
                 </marquee>
 
-                <p class="selected">
-                    wybrane projekty
-                </p>
-
                 <div class="featured-projects">
 
-                    <a class="project-tile" href="projekty.html">
+                    <a class="project-tile" href="projekt.html#upadek-ikony">
 
                         <span class="project-image">
 
@@ -131,29 +127,23 @@
 
                         </span>
 
-                        <span class="project-caption">
-                            upadek ikony
-                        </span>
-
                     </a>
 
-                    <a class="project-tile" href="projekty.html">
+                    <div class="project-feature-group">
+                        <a class="project-tile" href="projekt.html?project=acconci-aktualizacja#ranking-artystow" aria-label="Top Art — ranking artystów">
+                            <span class="project-image">
+                                <img src="projekty/acconci_aktualizacja/miniaturka_top_art.png" alt="Top Art">
+                            </span>
+                        </a>
 
-                        <span class="project-image">
-
-                            <img src="index_materiały/ranking_artystów.png"
-                                 alt="ranking artystow"
-                                 onerror="this.hidden=true; this.nextElementSibling.hidden=false">
-
-                            <span hidden>ranking-artystow.jpg</span>
-
-                        </span>
-
-                        <span class="project-caption">
-                            ranking artystów
-                        </span>
-
-                    </a>
+                        <a class="playlist-tile"
+                           href="https://open.spotify.com/playlist/0bhufu4Rz2tPGPj2nxADFF"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Otwórz playlistę na Spotify">
+                            <img src="playlista.png" alt="Ikona playlisty Spotify">
+                        </a>
+                    </div>
 
                 </div>
 
@@ -181,7 +171,7 @@
         const music = document.getElementById("bg-music");
         const songPlay = document.querySelector(".song-play");
 
-        songPlay.addEventListener("click", () => {
+        function toggleMusic() {
             if (music.paused) {
                 music.play();
                 songPlay.textContent = "wyłącz piosenkę ■";
@@ -189,8 +179,16 @@
                 music.pause();
                 songPlay.textContent = "piosenka o mnie ▶";
             }
+        }
+
+        songPlay.addEventListener("click", toggleMusic);
+        songPlay.addEventListener("keypress", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                toggleMusic();
+            }
         });
     </script>
+    <script src="i18n.js"></script>
 
 </body>
 

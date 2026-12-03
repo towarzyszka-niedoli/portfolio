@@ -47,11 +47,7 @@
 }
 
 .cv-band {
-    margin: 0;
-    padding: clamp(12px, 1.8vw, 24px) clamp(26px, 4vw, 100px);
-    color: white;
-    font-size: clamp(13px, 1.15vw, 20px);
-    line-height: 1;
+    height: clamp(12px, 1.4vw, 18px);
 }
 
 .cv-band-red {
@@ -60,18 +56,56 @@
 
 .cv-band-green {
     background: var(--green);
-    color: var(--black);
 }
 
 .cv-band-pink {
     background: var(--pink);
-    color: var(--black);
+}
+
+.cv-band-blue {
+    background: var(--blue);
+}
+
+.cv-band-yellow {
+    background: var(--yellow);
+}
+
+.cv-section-title {
+    margin: 0;
+    padding: 8px clamp(26px, 4vw, 100px) 0;
+    font-size: clamp(13px, 1.15vw, 20px);
+    font-weight: 400;
+    line-height: 1;
+}
+
+.cv-title-red {
+    color: var(--red);
+}
+
+.cv-title-green {
+    color: var(--green);
+}
+
+.cv-title-pink {
+    color: var(--pink);
+}
+
+.cv-title-blue {
+    color: var(--blue);
+}
+
+.cv-title-yellow {
+    color: var(--yellow);
+}
+
+.cv-section .cv-text {
+    padding-top: clamp(12px, 1.5vw, 22px);
 }
 
 .cv-text {
     padding: clamp(16px, 1.8vw, 26px) clamp(26px, 4vw, 100px);
     font-size: clamp(12px, 1.05vw, 18px);
-    font-weight: 700;
+    font-weight: 400;
     line-height: 1.22;
 }
 
@@ -88,6 +122,18 @@
     text-decoration: underline;
 }
 
+.cv-section-group .cv-text a {
+    color: var(--green);
+}
+
+.cv-section-publications .cv-text a {
+    color: var(--blue);
+}
+
+.cv-highlight {
+    color: var(--pink);
+}
+
 @media (max-width: 900px) {
     .cv-page {
         width: min(100% - 24px, 1734px);
@@ -100,5 +146,10 @@
 
     .cv-paper {
         width: 100%;
+    }
+
+    .cv-section-title {
+        padding-right: 16px;
+        padding-left: 16px;
     }
 }

@@ -94,7 +94,7 @@ a {
 
 .nav a {
     color: var(--yellow);
-    font-size: clamp(11px, 1.08vw, 18px);
+    font-size: 14px;
     font-weight: 700;
     line-height: .8;
     text-align: center;
@@ -121,7 +121,7 @@ a {
     left: 2.8vw;
     top: 4.8%;
     width: 28.7vw;
-    height: 90.5%;
+    height: min(748px, 90.5%);
 }
 
 .cross-link {
@@ -168,25 +168,40 @@ a {
 .home-panel {
     position: absolute;
     top: 4.8%;
-    right: 3.25vw;
-    width: 65.2vw;
-    height: 90.5%;
+    left: calc(31.5vw + 10px);
+    width: min(1036px, calc(68.5vw - 30px));
+    height: min(748px, 90.5%);
     min-width: 560px;
     background: var(--blue);
-    overflow: hidden;
+    overflow: visible;
+}
+
+@media (min-width: 1540px) {
+    .left-column,
+    .home-panel {
+        height: 748px;
+    }
+
+    .home-panel {
+        left: auto;
+        right: 20px;
+        width: 1036px;
+    }
 }
 
 .name-image {
-    position: absolute;
-    left: 1.5%;
-    top: 3%;
+    position: relative;
     width: 96.8%;
-    height: 12%;
+    height: auto;
+    aspect-ratio: 712 / 106;
+    margin: 2% auto 0;
     display: grid;
     place-items: center;
 }
 
 .name-image img {
+    position: absolute;
+    inset: 0;
     display: block;
     width: 100%;
     height: 100%;
@@ -199,26 +214,44 @@ a {
 
 .name-fallback {
     color: var(--red);
-    font-size: clamp(24px, 3.2vw, 54px);
+    font-size: 40px;
     font-weight: 700;
     line-height: .9;
     text-align: center;
 }
 
+.intro-row {
+    position: relative;
+    margin: 12px 26px 0;
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    column-gap: 24px;
+    align-items: start;
+}
+
 .portrait-box {
-    position: absolute;
-    left: 4.8%;
-    top: 23.5%;
-    width: 36.2%;
-    height: 52%;
+    position: relative;
+    width: 240px;
     background: transparent;
 }
 
 .portrait-box img {
-    width: 100%;
-    height: 100%;
+    width: 240px;
+    height: 240px;
     display: block;
     object-fit: contain;
+    object-position: center top;
+}
+
+.portrait-caption {
+    position: relative;
+    width: 100%;
+    color: var(--yellow);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1;
+    margin-top: 8px;
 }
 
 .portrait-box span,
@@ -233,30 +266,32 @@ a {
 }
 
 .hello {
-    position: absolute;
-    left: 43.4%;
-    top: 26%;
-    width: 47%;
+    position: relative;
+    min-width: 0;
+    width: auto;
     margin: 0;
     color: var(--yellow);
-    font-size: clamp(11px, .95vw, 18px);
+    font-size: 14px;
     font-weight: 700;
-    line-height: 1.35;
+    line-height: 1.4;
     text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.hello a {
+    color: var(--red);
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 .song-play {
-    position: absolute;
-    left: 5.4%;
-    top: 80%;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: var(--red);
-    font-family: "Courier New", Courier, monospace;
-    font-size: clamp(10px, .82vw, 15px);
-    font-weight: 700;
+    position: relative;
     cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.song-play:hover {
+    opacity: 0.8;
 }
 
 .entertainment {
@@ -269,38 +304,25 @@ a {
     padding-top: 0;
     background: var(--black);
     color: var(--yellow);
-    font-size: clamp(12px, 1.18vw, 21px);
+    font-size: 16px;
     font-weight: 700;
     line-height: 1.75;
 }
 
-.selected {
-    position: absolute;
-    left: 0;
-    top: 57%;
-    width: 100%;
-    margin: 0;
-    color: var(--red);
-    font-size: clamp(12px, 1.05vw, 18px);
-    font-weight: 700;
-    line-height: 1;
-    text-align: center;
-}
-
 .featured-projects {
     position: absolute;
-    left: 45%;
-    right: 6%;
-    top: 64%;
+    left: 290px;
+    right: 26px;
+    top: 62%;
     bottom: 10%;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 14%;
+    gap: 3%;
 }
 
 .project-tile {
     display: grid;
-    grid-template-rows: minmax(0, 86%) minmax(18px, 14%);
+    grid-template-rows: 1fr;
     min-width: 0;
     min-height: 0;
     color: var(--yellow);
@@ -324,14 +346,27 @@ a {
     object-fit: contain;
 }
 
-.project-caption {
+.project-feature-group {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(6px, 1vw, 16px);
+    min-width: 0;
+    min-height: 0;
+}
+
+.playlist-tile {
     display: block;
-    align-self: start;
-    color: var(--yellow);
-    font-size: clamp(12px, 1.25vw, 22px);
-    font-weight: 700;
-    line-height: 1;
-    text-shadow: 2px 2px 0 var(--blue);
+    width: clamp(42px, 6.5vw, 84px);
+    aspect-ratio: 1;
+    justify-self: center;
+}
+
+.playlist-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 .background-reveal {
@@ -356,7 +391,7 @@ a {
 
 .wp-footer a {
     color: var(--yellow);
-    font-size: clamp(11px, 1.08vw, 18px);
+    font-size: 14px;
     font-weight: 700;
     line-height: .85;
 }
@@ -382,7 +417,7 @@ a {
     }
 
     .nav a {
-        font-size: clamp(10px, 3.2vw, 16px);
+        font-size: 12px;
     }
 
     .stage {

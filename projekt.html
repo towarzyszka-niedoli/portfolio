@@ -33,43 +33,1550 @@
     <main>
         <a class="back-link" href="projekty.html">wróć do projektów</a>
         <h1 class="page-title" id="project-title">PROJEKT</h1>
-        <section class="project-shell">
-            <p id="project-year">rok do uzupełnienia</p>
-            <p>Tu możesz wkleić opis, zdjęcia, wideo, dokumentację i linki dla wybranego projektu.</p>
+        
+        <section class="project-container">
+            <!-- Left column: Media gallery -->
+            <div class="project-media">
+                <div class="media-primary">
+                    <!-- Image, video or other primary content -->
+                </div>
+                <div class="media-secondary">
+                    <div class="media-item">
+                        <!-- Secondary content item 1 -->
+                    </div>
+                    <div class="media-item">
+                        <!-- Secondary content item 2 -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right column: Project info & description -->
+            <aside class="project-info">
+                <h2 class="project-info-title" id="project-info-title">TYTUŁ PRACY</h2>
+                
+                <div class="project-details">
+                    <div class="detail-group">
+                        <dt>rok powstania</dt>
+                        <dd id="project-year">rok do uzupełnienia</dd>
+                    </div>
+                    
+                    <div class="detail-group">
+                        <dt>technika</dt>
+                        <dd id="project-technique">-</dd>
+                    </div>
+                    
+                    <div class="detail-group">
+                        <dt>opis</dt>
+                        <dd id="project-description">Tu możesz wkleić opis projektu.</dd>
+                    </div>
+                </div>
+            </aside>
         </section>
     </main>
 
     <script>
         const projects = {
-            "hierofania-tv": ["HIEROFANIA TV", "2026"],
-            "upadek-ikony": ["upadek ikony", "2025"],
-            "i-love-america": ["I love america", "2025"],
-            "moje-martwe-zwierzatka": ["moje martwe zwierzątka", "2025"],
-            "modle-sie-za-konsumpcjoznim": ["modlę się za konsumpcjoznim (12h perfo)", "2025"],
-            "podrecznik-obslugi-sb": ["podręcznik obsługi sb", "2025"],
-            "pato-przedszkole": ["Pato-przedszkole", "2025"],
-            "girls-world": ["girl's world", "2024"],
-            "katharsis": ["katharsis", "2024"],
-            "acconci-aktualizacja": ["acconci_aktualizacja", "2024"],
-            "kontr-komunikat": ["Kontr-komunikat", "2024"],
-            "wesele-y2k": ["Wesele_y2k", "2024"],
-            "morze": ["morze", "2024"],
-            "stratyfikacja": ["Stratyfikacja", "2023"],
-            "corka-takiej-matki": ["córka takiej matki", "2023"],
-            "las": ["las", "2023"],
-            "chaos": ["chaos", "2023"],
-            "designair": ["designAIR", "2023"],
-            "kibol": ["kibol", "2023"],
-            "robaki": ["robaki", "2023"],
-            "rokitnik": ["rokitnik", "2023"]
+            "hierofania-tv": {
+                title: "hierofania tv",
+                year: "2026",
+                technique: "-",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "poczekalnia": {
+                title: "poczekalnia",
+                year: "2026",
+                technique: "magazyn/zin, plakaty A1, odtwarzacz MP3",
+                description: "Projekt poczekalnia reprezentuje w sobie mnogość informacji medialnych, przekonań podzielanych przez pokolenie, trwające aktualnie w czasach tzw. „kryzysu płci”. Codzienne performowanie swojego wizerunku, nonszalanckie granie, przebieranie się, tworzenie swojej persony-maski, z jednej strony pochwalane, z drugiej wyśmiewane w mediach społecznościowych. Można przypuszczać, że ironia i humor służą nam jako mechanizmy obronne, wspomagające funkcjonowanie w świecie powierzchownych relacji i dystansu emocjonalnego."
+            },
+            "tekst-krytyczny": {
+                title: "tekst krytyczny: ontologiczna recenzja zabawek z chińczyka",
+                year: "2026",
+                technique: "wideo, tekst",
+                description: "wszystkie info w filmiku :)"
+            },
+            "dobranoc-panie-jezu": {
+                title: "dobranoc panie jezu, howdy my wild west dream",
+                year: "2026",
+                technique: "wideo",
+                description: "Manifest nowej ścieżki mojej praktyki artystycznej."
+            },
+            "upadek-ikony": {
+                title: "upadek ikony",
+                year: "2025",
+                technique: "-",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "i-love-america": {
+                title: "i love america",
+                year: "2025",
+                technique: "-",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "moje-martwe-zwierzatka": {
+                title: "moje martwe zwierzątka",
+                year: "2025",
+                technique: "-",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "modle-sie-za-konsumpcjoznim": {
+                title: "modlę się za konsumpcjonizm (12h perfo)",
+                year: "2025",
+                technique: "performance 12-godzinny",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "podrecznik-obslugi-sb": {
+                title: "podręcznik obsługi siebie",
+                year: "2025",
+                technique: "książka w formie segregatora, strony w formacie A4",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "pato-przedszkole": {
+                title: "PATO PRZEDSZKOLE",
+                year: "2025",
+                technique: "instalacja site-specific, fotografia",
+                description: "Instalacja site-specific i dokumentacja fotograficzna."
+            },
+            "girls-world": {
+                title: "girl's world",
+                year: "2024",
+                technique: "-",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "katharsis": {
+                title: "puste mieszkanie po imprezie, a ja przeżywam katharsis",
+                year: "2024",
+                technique: "fotografiki",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "acconci-aktualizacja": {
+                title: "acconci_aktualizacja",
+                year: "2024",
+                technique: "tekst, wideo, performans dokamerowy",
+                description: "Aktualizacja pracy „Theme Song” Vito Acconciego z 1973 roku wykonana w ramach Pracowni Sztuki Pojęciowej. Założeniem działania było zachowanie idei artysty oraz oryginalnej treści wideo, przy modyfikacji kontekstem."
+            },
+            "kontr-komunikat": {
+                title: "kontr-komunikat: ulotki farmaceutyczne",
+                year: "2024",
+                technique: "instalacja - 2 grafiki w formacie A4 + 2 odtwarzacze mp3",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "wesele-y2k": {
+                title: "wesele_y2k",
+                year: "2024",
+                technique: "animacja 3d",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "eksperymenty-z-pomidorem": {
+                title: "eksperymenty z pomidorem",
+                year: "2024",
+                technique: "stream art",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "morze": {
+                title: "morze",
+                year: "2024",
+                technique: "wideopoezja",
+                description: ""
+            },
+            "stratyfikacja": {
+                title: "stratyfikacja",
+                year: "2023-2024",
+                technique: "tekst, wideo",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "corka-takiej-matki": {
+                title: "córka TAKIEJ! matki",
+                year: "2023-2024",
+                technique: "obiekt, zin",
+                description: "Tu możesz wkleić opis projektu."
+            },
+            "las": {
+                title: "las",
+                year: "2023",
+                technique: "dokumentacja fotograficzna interwencji",
+                description: "Działanie o charakterze performatywnym w skupiało się na pracy w przestrzeni lasu, poszukiwaniu relacji, zaznaczeniu swojego miejsca w tym ekosystemie. Było pierwszym zadaniem wykonywanym w ramach Pracowni Archisfery."
+            },
+            "chaos": {
+                title: "chaos",
+                year: "2023",
+                technique: "cykl fotografik",
+                description: "CHAOS to historie o innym postrzeganiu świata, o dojrzeniu tej drugiej rzeczywistości, innych wymiarów, tego co kryje się pod powłoką codzienności. Fotografki zostały przerobione wyłącznie z użyciem krzywych RGB - dlatego projekt traktuje o zmianach percepcji otaczającego nas świata, o pokazaniu tego, co jest niedostępne dla naszej świadomości przez percepcje ludzkiego oka."
+            },
+            "designair": {
+                title: "projekt designair",
+                year: "2023",
+                technique: "fotografia, ceramika, sitodruk",
+                description: "Cykl warsztatów z fotografii, sitodruku oraz ceramiki organizowany przez School of Form Uniwersytetu SWPS w Warszawie we współpracy z firmą Sizeer i Nike. Spośród zgłoszeń do projektu, wybrano 15 młodych twórców z całej Polski, którzy przez kolejne 3 miesiące spotykali się na zjazdach weekendowych, aby realizować grupowe zadania i indywidualne projekty w temacie AIR."
+            },
+            "kibol": {
+                title: "kibol",
+                year: "2023",
+                technique: "fotografia",
+                description: "Projekt fotograficzny traktuje o środowiskach kibolskich, pochodzących z naszych rodzinnych miast. Mówi o sile tych ugrupowań, widocznej w przestrzeni miejskiej; o naszych „korzeniach”, których próbujemy się wyzbyć; i o dostrzeżeniu piękna w tym, co już dawno nauczyliśmy się ignorować."
+            },
+            "robaki": {
+                title: "unia europejska każe nam jeść robaki!!!",
+                year: "2023",
+                technique: "dokumentacja foto + wideo performansu",
+                description: "Projekt dotyka problemu manipulacji w mediach, szczególnie widocznej w propagandowych reportażach TVP w 2023 roku, które często stawały się powodem wielu sporów wewnątrz polskich rodzin."
+            }
         };
 
-        const slug = window.location.hash.replace("#", "");
-        const current = projects[slug] || ["PROJEKT", "rok do uzupełnienia"];
-        document.getElementById("project-title").textContent = current[0];
-        document.getElementById("project-year").textContent = current[1];
-        document.title = `${current[0]} - Wiktoria Paszkiewicz`;
+        const projectParams = new URLSearchParams(window.location.search);
+        const slug = projectParams.get("project") || window.location.hash.slice(1);
+        const projectJumpTarget = projectParams.has("project") ? window.location.hash.slice(1) : "";
+        const isUpadekPrototype = slug === "upadek-ikony";
+        const isAmericaProject = slug === "i-love-america";
+        const isDeadAnimalsProject = slug === "moje-martwe-zwierzatka";
+        const isGirlsWorldProject = slug === "girls-world";
+        const isConsumerismProject = slug === "modle-sie-za-konsumpcjoznim";
+        const isGuidebookProject = slug === "podrecznik-obslugi-sb";
+        const isPharmaProject = slug === "kontr-komunikat";
+        const isKatharsisProject = slug === "katharsis";
+        const isWeseleProject = slug === "wesele-y2k";
+        const isPomidorProject = slug === "eksperymenty-z-pomidorem";
+        const isStratyfikacjaProject = slug === "stratyfikacja";
+        const isDaughterProject = slug === "corka-takiej-matki";
+        const isLasProject = slug === "las";
+        const isChaosProject = slug === "chaos";
+        const isDesignairProject = slug === "designair";
+        const isPoczekalniaProject = slug === "poczekalnia";
+        const isCriticalTextProject = slug === "tekst-krytyczny";
+        const isGoodnightJesusProject = slug === "dobranoc-panie-jezu";
+        const isPatoPrzedszkoleProject = slug === "pato-przedszkole";
+        const isAcconciProject = slug === "acconci-aktualizacja";
+        const isMorzeProject = slug === "morze";
+        const isRobakiProject = slug === "robaki";
+        const isKibolProject = slug === "kibol";
+        const current = projects[slug] || {
+            title: "PROJEKT",
+            year: "rok do uzupełnienia",
+            technique: "-",
+            description: "Wybierz projekt z listy."
+        };
+        
+        document.getElementById("project-title").textContent = current.title;
+        document.getElementById("project-info-title").textContent = current.title;
+        document.getElementById("project-year").textContent = current.year;
+        document.getElementById("project-technique").textContent = current.technique;
+        document.getElementById("project-description").textContent = current.description;
+        document.title = `${current.title} - Wiktoria Paszkiewicz`;
+
+        if (isPoczekalniaProject) {
+            document.body.classList.add("project-poczekalnia");
+
+            const cover = document.createElement("section");
+            cover.className = "poczekalnia-cover";
+            cover.setAttribute("aria-label", "poczekalnia");
+            cover.innerHTML = '<img src="projekty/poczekalnia/tytuł.png" alt="poczekalnia">';
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="poczekalnia-story">
+                    <header class="poczekalnia-intro">
+                        <dl class="poczekalnia-meta">
+                            <div><dt>data powstania</dt><dd>2026</dd></div>
+                            <div><dt>technika</dt><dd>magazyn/zin, plakaty A1, odtwarzacz mp3</dd></div>
+                            <div><dt>współautorka</dt><dd>Julia Baran</dd></div>
+                            <div class="poczekalnia-exhibition">
+                                <dt>wystawy</dt>
+                                <dd>02-04.10.2026 wystawa Ab OVO 2026 reAkcja Czasoprzestrzeń, ul. Tramwajowa 1-3, Wrocław</dd>
+                            </div>
+                        </dl>
+                        <img class="poczekalnia-exhibition-image" src="projekty/poczekalnia/wystawa4.jpg" alt="Wystawa poczekalnia — fotografia 4">
+                    </header>
+
+                    <section class="poczekalnia-copy" aria-label="Opis projektu">
+                        <p>Projekt „poczekalnia” reprezentuje w sobie mnogość informacji medialnych, przekonań podzielanych przez pokolenie, trwające aktualnie w czasach tzw. „kryzysu płci”. Codzienne performowanie swojego wizerunku, nonszalanckie granie, przebieranie się, tworzenie swojej persony-maski, z jednej strony pochwalane, z drugiej wyśmiewane w mediach społecznościowych. Można przypuszczać, że ironia i humor służą nam jako mechanizmy obronne, wspomagające funkcjonowanie w świecie powierzchownych relacji i dystansu emocjonalnego.</p>
+
+                        <section class="poczekalnia-magazine" aria-label="Magazyn MEN">
+                            <h2>MEN — magazyn</h2>
+                            <div class="poczekalnia-flipbook" data-page-count="32">
+                                <div class="poczekalnia-book" aria-label="Magazyn MEN — przewracaj strony przeciągając ich narożniki"></div>
+                                <p class="poczekalnia-book-status" aria-live="polite">Ładowanie magazynu…</p>
+                                <a class="poczekalnia-pdf-link" href="projekty/poczekalnia/men%20gazetka%20a4.pdf" target="_blank" rel="noopener">Otwórz magazyn w osobnej karcie</a>
+                            </div>
+                        </section>
+
+                        <section class="poczekalnia-audio" aria-label="Nagranie Nasze Męskie Radio">
+                            <button class="poczekalnia-audio-button" type="button" aria-label="Odtwórz Nasze Męskie Radio">
+                                <img src="projekty/poczekalnia/mp3.png" alt="Kliknij, aby odtworzyć Nasze Męskie Radio">
+                            </button>
+                            <audio class="poczekalnia-audio-player" controls preload="none" aria-label="Nasze Męskie Radio"></audio>
+                            <p class="poczekalnia-audio-status" aria-live="polite" hidden></p>
+                        </section>
+
+                        <div class="poczekalnia-posters" aria-label="Plakaty">
+                            <img src="projekty/poczekalnia/plakat1.jpg" alt="Plakat poczekalni — 1">
+                            <img src="projekty/poczekalnia/plakat2.jpg" alt="Plakat poczekalni — 2">
+                        </div>
+
+                        <div class="poczekalnia-exhibition-gallery" aria-label="Zdjęcia z wystawy">
+                            <img src="projekty/poczekalnia/wystawa2.jpg" alt="Wystawa poczekalnia — fotografia 2">
+                            <img src="projekty/poczekalnia/wystawa3.jpg" alt="Wystawa poczekalnia — fotografia 3">
+                            <img src="projekty/poczekalnia/wystawa1.png" alt="Wystawa poczekalnia — fotografia 1">
+                        </div>
+                    </section>
+                </article>
+            `;
+
+            const flipbook = projectContainer.querySelector(".poczekalnia-flipbook");
+            const bookContainer = flipbook.querySelector(".poczekalnia-book");
+            const bookStatus = flipbook.querySelector(".poczekalnia-book-status");
+            const pageCount = Number(flipbook.dataset.pageCount);
+            const pageFlipScript = document.createElement("script");
+            pageFlipScript.src = "projekty/poczekalnia/vendor/page-flip.browser.min.js";
+            pageFlipScript.onload = () => {
+                if (!window.St || !window.St.PageFlip) {
+                    bookStatus.textContent = "Nie udało się uruchomić animowanego magazynu. Otwórz PDF w osobnej karcie.";
+                    return;
+                }
+
+                const pageImages = Array.from({ length: pageCount }, (_, index) =>
+                    `projekty/poczekalnia/pages/strona-${String(index + 1).padStart(2, "0")}.webp`
+                );
+                const pageFlip = new window.St.PageFlip(bookContainer, {
+                    width: 340,
+                    height: 480,
+                    size: "stretch",
+                    minWidth: 280,
+                    maxWidth: 720,
+                    minHeight: 396,
+                    maxHeight: 1020,
+                    showCover: true,
+                    usePortrait: true,
+                    drawShadow: true,
+                    maxShadowOpacity: 0.45,
+                    flippingTime: 800
+                });
+
+                pageFlip.loadFromImages(pageImages);
+                pageFlip.on("flip", (event) => {
+                    bookStatus.textContent = `Strona ${event.data + 1} z ${pageCount}`;
+                });
+                bookStatus.textContent = "Przeciągnij lub kliknij narożnik strony, aby ją przewrócić.";
+            };
+            pageFlipScript.onerror = () => {
+                bookStatus.textContent = "Nie udało się załadować animowanego magazynu. Otwórz PDF w osobnej karcie.";
+            };
+            document.head.append(pageFlipScript);
+
+            const audioButton = projectContainer.querySelector(".poczekalnia-audio-button");
+            const audioPlayer = projectContainer.querySelector(".poczekalnia-audio-player");
+            const audioStatus = projectContainer.querySelector(".poczekalnia-audio-status");
+            audioPlayer.src = "projekty/poczekalnia/NASZE_MESKIE_RADIO_FM.mp3";
+            audioButton.addEventListener("click", () => {
+                audioPlayer.play().catch((error) => {
+                    console.error("Nie udało się odtworzyć nagrania Nasze Męskie Radio.", error);
+                    audioStatus.textContent = "Nie udało się odtworzyć pliku audio.";
+                    audioStatus.hidden = false;
+                });
+            });
+            audioPlayer.addEventListener("error", () => {
+                audioStatus.textContent = "Nie udało się wczytać pliku audio.";
+                audioStatus.hidden = false;
+            });
+        }
+
+        if (isUpadekPrototype) {
+            document.body.classList.add("project-upadek");
+
+            const cover = document.createElement("section");
+            cover.className = "project-cover";
+            cover.setAttribute("aria-label", "IKONA — Upadek ikony");
+            cover.innerHTML = `
+                <a href="telegazeta.html" aria-label="Przejdź do telegazety projektu Upadek ikony">
+                    <img src="projekty/upadek ikony/transparent tv.gif" alt="Telewizor — Upadek ikony">
+                </a>
+            `;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="upadek-story">
+                    <section class="upadek-intro" aria-label="Podstawowe informacje o projekcie">
+                        <dl class="upadek-meta">
+                            <div><dt>data powstania</dt><dd>2024-2025</dd></div>
+                            <div><dt>technika</dt><dd>interaktywna strona internetowa / dokumentacja wideo (8:22)</dd></div>
+                            <div class="meta-wide"><dt>wystawy</dt><dd>24-30.04.2025 SEMIOFOR - chwilami śnię, że myślę w ramach Cracow Art Week KRAKERS, Galeria Labirynt, ul. Brzozowa 9, Kraków<br><br>13–16.06.2025 wystawa TECHNOlogy, galeria Prześwit, ul. Freta 39, Warszawa<br><br>23-24.01.2026 wystawa w ramach wydarzenia ZNIKAJĄCY KLUB x ZETO organizowana przez zespół Wyspa Tamka we współpracy z OKiS i BWA Wrocław, ul. Ofiar Oświęcimskich 7, Wrocław<br><br>02-04.10.2026 wystawa Ab OVO 2026 reAkcja Czasoprzestrzeń, ul. Tramwajowa 1-3, Wrocław</dd></div>
+                        </dl>
+                    </section>
+
+                    <section class="upadek-copy" aria-label="Opis projektu">
+                    <div class="story-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/DQsOg7qa_dc?si=b_UeDx-2l9qF69ef" title="Dokumentacja wideo projektu Upadek ikony" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                    <p><strong>UPADEK IKONY</strong> to projekt hipertekstualnej narracji wykonany w ramach Pracowni Transmediów ASP Kraków, który eksploruje 3 definicje ikony, jako tradycyjnej ikony chrześcijańsko-bizantyjskiej, ikony popkultury oraz ikonki komputerowej.</p>
+
+                    <p>Zakres zainteresowania przedstawia <a class="bold-link" href="projekty/upadek ikony/IKONA_MAPKA.svg">INTERAKTYWNA MAPKA</a> wraz z linkami źródłowymi, rozszerzającymi dane pojęcia i zjawiska.</p>
+                    <a class="story-image" href="projekty/upadek ikony/IKONA_MAPKA.svg">
+                        <img src="projekty/upadek ikony/IKONA_MAPKA.svg" alt="Interaktywna mapka projektu IKONA">
+                    </a>
+
+                    <p>Projekt składa się z obiektu MONSTRANCJA stworzonego z odpadów elektronicznych oraz 5 krótkich form wideo, mówiących o rozmaitych upadłych ikonach - od telewizji po archetypy ról płciowych, symbolizowane przez postaci z nostalgicznych gier komputerowych. Do "ożywienia" napisanych przeze mnie tekstów, czyli stworzenia warstwy dźwiękowej filmików użyłam AI. Takie działanie ma skłaniać do dyskusji o zasadności użycia AI, szczególnie w kontekście artystyczno-muzycznym, ale i objawia nam NOWĄ IKONĘ, która podobnie jak pozostałe, może bardzo szybko upaść. Problematykę prac audiowizualnych poszerzają załączone <a href="scenariusze.html">&gt;&gt;&gt; SCENARIUSZE &lt;&lt;&lt;</a></p>
+
+                    <nav class="story-navigation" aria-label="nawigacja po projekcie">
+                        <img src="projekty/upadek ikony/strzałka.gif" alt="">
+                        <a class="database-link" href="swiete-obrazki.html">
+                            <img src="projekty/upadek ikony/20250123_160955.png" alt="Otwórz bazę świętych obrazków">
+                        </a>
+                        <img src="projekty/upadek ikony/strzałka2.gif" alt="">
+                    </nav>
+
+                    <p>Poszukując inspiracji, stworzyłam również <a class="bold-link" href="swiete-obrazki.html">bazę "świętych obrazków"</a>, czyli fotografie, grafiki, internetowe przedstawienia Jezusa, które stanowią dla mnie współczesną, mocno zdeformowaną formę ikony (bizantyjskiej).</p>
+
+                    <p>Całość projektu umieściłam w <span class="hover-folder">segregatorze<span class="hover-folder-image"><img src="projekty/upadek ikony/directory_closed-4.png" alt="Ikona segregatora"></span></span>, gdzie znajdują się "święte obrazki", prace pisemne oraz kody QR, prowadzące do materiałów wideo. Taka forma ma przypominać nostalgiczne kolekcjonowanie karteczek z ulubionymi postaciami z popkultury (dziecięcymi ikonami). Możliwa jest wymiana karteczek (najlepiej na brokatowe), dodanie nowych, zmiana miejsc, pełna dowolność w obcowaniu z projektem!</p>
+
+                    <p>Natomiast tych, preferujących formy elektroniczne, zapraszam do kliknięcia na telewizor i eksploracji ikonicznych kanałów UPADKU IKONY!</p>
+                    <a class="story-image story-image-tv" href="telegazeta.html">
+                        <img src="projekty/upadek ikony/tv upadek ikony.gif" alt="Telewizor z projektem Upadek ikony — przejdź do telegazety">
+                    </a>
+
+                    <h2 class="story-caption">OBIEKT MONSTRANCJA</h2>
+                    <img class="story-image story-image-monst" src="projekty/upadek ikony/monstrancja.png" alt="Monstrancja wykonana z elementów elektronicznych">
+                    <p>na koniec wideo dokumentacja z kościelnym akcentem</p>
+                    <div class="story-video"><iframe width="560" height="315" src="https://www.youtube.com/embed/orxleKv5z1s?si=l6-pqKAFqiSlwa_s" title="Dokumentacja wideo obiektu Monstrancja" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isAmericaProject) {
+            document.body.classList.add("project-america");
+
+            const cover = document.createElement("section");
+            cover.className = "america-cover";
+            cover.setAttribute("aria-label", "I Love America and America Loves Me");
+            cover.innerHTML = `<h1>i love america and america loves me</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="america-story">
+                    <header class="america-intro">
+                        <dl class="america-meta">
+                            <div><dt>data powstania</dt><dd>2025</dd></div>
+                            <div><dt>technika</dt><dd>wideo, autorski utwór udźwiękowiony z użyciem AI SUNO</dd></div>
+                        </dl>
+                        <img class="america-thumbnail" src="projekty/i love america/minaturka.png" alt="I Love America and America Loves Me">
+                    </header>
+
+                    <section class="america-copy" aria-label="Opis projektu">
+                        <p>Projekt <strong>i love america and america loves me</strong> jest satyrycznym obrazem USA, z perspektywy kogoś, kto nigdy tam nie był. To synteza popkulturowych informacji nt. Ameryki, naturalnie napływających do nas każdego dnia przez media społecznościowe (wiodąca rola TikToka i #I'mtooEropeanforThis).</p>
+
+                        <div class="america-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/UEkJ9yfopCg?si=PUdsTWs30X7eP52q" title="I Love America and America Loves Me" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p>Trzonem projektu jest powyższy utwór muzyczny napisany i zmontowany przeze mnie, natomiast "ożywiony" (udźwiękowiony) z pomocą AI suno.<br><br>W formie nieukończonej dostępna jest również strona internetowa, która w założeniu miała pozwalać na eksploracje mojej wersji delirycznego Nowego Jorku.</p>
+
+                        <a class="america-gif-link" href="https://ny-adventure.neocities.org/" target="_blank" rel="noopener">
+                            <img src="projekty/i love america/gif america.gif" alt="America">
+                        </a>
+                        <a class="america-external-link" href="https://ny-adventure.neocities.org/" target="_blank" rel="noopener">&gt; &gt; https://ny-adventure.neocities.org/ &lt; &lt;</a>
+
+                        <div class="america-pdf">
+                            <iframe src="projekty/i love america/inspo1.pdf" title="Inspiracja I Love America — dokument 1"></iframe>
+                            <iframe src="projekty/i love america/inspo_beuys.pdf" title="Inspiracja I Love America — Joseph Beuys"></iframe>
+                            <iframe src="projekty/i love america/inspo2.pdf" title="Inspiracja I Love America — dokument 2"></iframe>
+                        </div>
+
+                        <p>Projekt inspirowany jest znanym działaniem Josepha Boysa <em>I Like America and America Likes Me</em> (1974) oraz innymi pracami artsystów związanych z NYC.</p>
+
+                        <img class="america-ending-gif" src="projekty/i love america/flag-eagle.gif" alt="Flaga i orzeł">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isDeadAnimalsProject) {
+            document.body.classList.add("project-dead-animals");
+
+            const cover = document.createElement("section");
+            cover.className = "dead-animals-cover";
+            cover.setAttribute("aria-label", "Moje martwe zwierzątka");
+            cover.innerHTML = `
+                <a href="https://mojemartwezwierzatka.neocities.org/" target="_blank" rel="noopener">
+                    <img src="projekty/moje martwe zwierzątka/tytul1.png" alt="Moje martwe zwierzątka">
+                </a>
+            `;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="dead-animals-story">
+                    <header class="dead-animals-intro">
+                        <dl class="dead-animals-meta">
+                            <div><dt>data powstania</dt><dd>2025</dd></div>
+                            <div><dt>technika</dt><dd>strona internetowa</dd></div>
+                            <div class="dead-animals-exhibitions">
+                                <dt>wystawy</dt>
+                                <dd>24.04-17.05.2025 <strong><em>TRUCHŁO</em></strong>, Galeria Dług, ul. Długa 6/6, Poznań</dd>
+                            </div>
+                        </dl>
+                        <img class="dead-animals-thumbnail" src="projekty/moje martwe zwierzątka/minaturka.JPG" alt="Moje martwe zwierzątka">
+                    </header>
+
+                    <section class="dead-animals-copy" aria-label="Opis projektu">
+                        <a class="dead-animals-external-link" href="https://mojemartwezwierzatka.neocities.org/" target="_blank" rel="noopener"><span>&gt;&gt;&gt;</span> https://mojemartwezwierzatka.neocities.org/ <span>&lt;&lt;&lt;</span></a>
+
+                        <p>"moje martwe zwierzątka" to interaktywna strona internetowa, która jest bazą informacji upamiętniającą tytułowe martwe zwierzęta. projekt podejmuje głównie dwa tematy - nostalgii i śmierci, które jawią się w treści, jak i w formie.</p>
+
+                        <a class="dead-animals-image-link" href="https://mojemartwezwierzatka.neocities.org/" target="_blank" rel="noopener">
+                            <img class="dead-animals-image" src="projekty/moje martwe zwierzątka/kodqr.gif" alt="Kod QR projektu">
+                        </a>
+
+                        <img class="dead-animals-image" src="projekty/moje martwe zwierzątka/strona główna.png" alt="Strona główna projektu Moje martwe zwierzątka">
+                        <p>to historia nie tylko o moich pupilach z przeszłości, ale również wspomnienie "starego, wolnego internetu". stronę stworzyłam tylko z użyciem kodowania html, a hostingiem jest neocities.org, wzorowane na nostalgicznym geocities z lat 90, które było miejscem początków internetu, blogów oraz własnych, darmowych, wirtualnych przestrzeni. dziś mamy dostęp jedynie do archiwów tych stron, z których wiele poświęconych było pupilom.</p>
+
+                        <img class="dead-animals-image" src="projekty/moje martwe zwierzątka/podstrona_pogrzeb1.png" alt="Podstrona pogrzebu — widok pierwszy">
+                        <p>poza podstronami o każdym zwierzęciu, istnieje jeszcze możliwość "odprawienia własnego pogrzebu" wybranego pupila, co pozwala nam na chwilę zadumy przy zmodyfikowanym lecz kultowym filmie "pogrzeb kota". po zakończeniu ceremonii przenosimy się do niebios, gdzie wszystkie zwierzątka są szczęśliwe razem.</p>
+
+                        <div class="dead-animals-pair">
+                            <img src="projekty/moje martwe zwierzątka/podstrona_pies.png" alt="Podstrona o zwierzęciu">
+                            <img src="projekty/moje martwe zwierzątka/strona_główna_dodaj_własne_zwierzątko.png" alt="Dodawanie własnego zwierzątka">
+                        </div>
+                        <p>i tak narodził się pomysł, aby stworzyć własną przestrzeń wirtualną, estetycznie przypominającą, jak najbardziej klimat web 1.0., zawierającą informacje, zdjęcia i filmiki martwych zwierząt. nie tylko moich, ponieważ strona ma możliwość dodania historii i fotografii własnego zwierzęcia, co ma na celu stworzenie pewnej społeczności, zgromadzonej wokół wspominania martwych przyjaciół.</p>
+
+                        <img class="dead-animals-image" src="projekty/moje martwe zwierzątka/podstrona_niebiosa.png" alt="Podstrona niebios">
+                        <p>projekt skłania do refleksji nad śmiercią i przemijaniem, przywraca nostalgiczne wspomnienia o początkach wirtualności i pierwszych społecznościach internetowych, porusza smutne tematy w kolorowy, niewinny sposób. wreszcie wpisuje się w obecny trend społeczeństwa, które coraz bardziej stara powrócić się do "prostszych czasów", zatopione jest w sentymencie i nostalgią za czymś, czego wcale nie doświadczyli. wszystko to z powodu lęku przed niepewną przyszłością w pogrążającym się w konfliktach i kryzysach świecie.</p>
+                        <img class="dead-animals-ending-gif" src="projekty/moje martwe zwierzątka/anigate.gif" alt="Animacja projektu">
+                        <a class="dead-animals-external-link dead-animals-external-link-final" href="https://mojemartwezwierzatka.neocities.org/" target="_blank" rel="noopener"><span>&gt;&gt;&gt;</span> https://mojemartwezwierzatka.neocities.org/ <span>&lt;&lt;&lt;</span></a>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isConsumerismProject) {
+            document.body.classList.add("project-consumerism");
+
+            const cover = document.createElement("section");
+            cover.className = "consumerism-cover";
+            cover.setAttribute("aria-label", current.title);
+            cover.innerHTML = `<img src="projekty/modlę się za konsumpcjonizm (12h perfo)/tytuł.png" alt="${current.title}">`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="consumerism-story">
+                    <header class="consumerism-intro">
+                        <dl class="consumerism-meta">
+                            <div><dt>data powstania</dt><dd>2025</dd></div>
+                            <div><dt>technika</dt><dd>performance 12-godzinny</dd></div>
+                            <div>
+                                <dt>wystawy</dt>
+                                <dd>21.06.2025 <strong><em>12 hours of what?</em></strong>, Dwunastogodzinna otwarta prezentacja performansów osób uczestniczących w II edycji Laboratorium percepcji, Piekarnia - Centrum Sztuk Performatywnych Instytutu im. Jerzego Grotowskiego, ul. Księcia Witolda 62, Wrocław</dd>
+                            </div>
+                        </dl>
+                    </header>
+
+                    <section class="consumerism-copy" aria-label="Dokumentacja performansu">
+                        <img class="consumerism-image" src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj1.jpg" alt="Dokumentacja performansu — zdjęcie 1">
+                        <p>Dwunastogodzinny performans łączył w sobie bogatą symbolikę popkulturową oraz religijną, zwracając uwagę na zaskakujące podobieństwa między tymi dwoma elementami życia. Tytułowa modlitwa odbywała się przez cały czas trwania działania w obrębie klęcznika z wykorzystaniem pomniejszych przedmiotów takich jak tabloidy, Biblia, harmonijka, flaga USA, opakowania z MacDonalda.</p>
+
+                        <div class="consumerism-pair">
+                            <img src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj2.jpg" alt="Dokumentacja performansu — zdjęcie 2">
+                            <img src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj3.jpg" alt="Dokumentacja performansu — zdjęcie 3">
+                        </div>
+
+                        <img class="consumerism-image" src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj4.jpg" alt="Dokumentacja performansu — zdjęcie 4">
+
+                        <div class="consumerism-triplet">
+                            <img src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj5.jpg" alt="Dokumentacja performansu — zdjęcie 5">
+                            <img src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj6.jpg" alt="Dokumentacja performansu — zdjęcie 6">
+                            <img src="projekty/modlę się za konsumpcjonizm (12h perfo)/zdj7.jpg" alt="Dokumentacja performansu — zdjęcie 7">
+                        </div>
+
+                        <p class="consumerism-credit">autorka zdjęć: Karolina Sołtys</p>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isGuidebookProject) {
+            document.body.classList.add("project-guidebook");
+
+            const cover = document.createElement("section");
+            cover.className = "guidebook-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="guidebook-story">
+                    <header class="guidebook-intro">
+                        <dl class="guidebook-meta">
+                            <div><dt>data powstania</dt><dd>2025</dd></div>
+                            <div><dt>technika</dt><dd>książka w formie segregatora, strony w formacie A4</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="guidebook-gallery" aria-label="Strony podręcznika">
+                        <img class="guidebook-page guidebook-page-single guidebook-page-centered" src="projekty/podręcznik obsługi sb/1.jpg" alt="Podręcznik obsługi siebie — strona 1">
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/2.jpg" alt="Podręcznik obsługi siebie — strona 2">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/3.jpg" alt="Podręcznik obsługi siebie — strona 3">
+                        </div>
+                        <img class="guidebook-page guidebook-page-single" src="projekty/podręcznik obsługi sb/4.png" alt="Podręcznik obsługi siebie — rozkładówka 4">
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/5.jpg" alt="Podręcznik obsługi siebie — strona 5">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/6.jpg" alt="Podręcznik obsługi siebie — strona 6">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/7.jpg" alt="Podręcznik obsługi siebie — strona 7">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/8.jpg" alt="Podręcznik obsługi siebie — strona 8">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/9.jpg" alt="Podręcznik obsługi siebie — strona 9">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/10.jpg" alt="Podręcznik obsługi siebie — strona 10">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/11.jpg" alt="Podręcznik obsługi siebie — strona 11">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/12.jpg" alt="Podręcznik obsługi siebie — strona 12">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/13.jpg" alt="Podręcznik obsługi siebie — strona 13">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/14.jpg" alt="Podręcznik obsługi siebie — strona 14">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/15.jpg" alt="Podręcznik obsługi siebie — strona 15">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/16.jpg" alt="Podręcznik obsługi siebie — strona 16">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/17.jpg" alt="Podręcznik obsługi siebie — strona 17">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/18.jpg" alt="Podręcznik obsługi siebie — strona 18">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/19.jpg" alt="Podręcznik obsługi siebie — strona 19">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/20.jpg" alt="Podręcznik obsługi siebie — strona 20">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/21.jpg" alt="Podręcznik obsługi siebie — strona 21">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/22.jpg" alt="Podręcznik obsługi siebie — strona 22">
+                        </div>
+                        <div class="guidebook-page-pair">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/23.jpg" alt="Podręcznik obsługi siebie — strona 23">
+                            <img class="guidebook-page" src="projekty/podręcznik obsługi sb/24.jpg" alt="Podręcznik obsługi siebie — strona 24">
+                        </div>
+                        <img class="guidebook-page guidebook-page-single guidebook-page-centered" src="projekty/podręcznik obsługi sb/25.jpg" alt="Podręcznik obsługi siebie — strona 25">
+                        <img class="guidebook-page guidebook-page-single" src="projekty/podręcznik obsługi sb/26.png" alt="Podręcznik obsługi siebie — rozkładówka 26">
+                        <img class="guidebook-page guidebook-page-single guidebook-page-centered" src="projekty/podręcznik obsługi sb/27.jpg" alt="Podręcznik obsługi siebie — strona 27">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isPharmaProject) {
+            document.body.classList.add("project-pharma");
+
+            const cover = document.createElement("section");
+            cover.className = "pharma-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="pharma-story">
+                    <header class="pharma-intro">
+                        <dl class="pharma-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>instalacja - 2 grafiki w formacie A4 + 2 odtwarzacze mp3</dd></div>
+                            <div>
+                                <dt>wystawy</dt>
+                                <dd>09-16.06.2024 <strong><em>WYSTAWA COROCZNA WYDZIAŁU INTERMEDIÓW</em></strong>, Galeria Opcja, ul. Berka Joselewicza 23, Kraków</dd>
+                            </div>
+                        </dl>
+                        <img class="pharma-exhibition-image" src="projekty/kontr-komunikat/zdj wystawa.JPG" alt="Wystawa Kontr-komunikatu w Galerii Opcja">
+                    </header>
+
+                    <section class="pharma-copy" aria-label="Opis projektu i dokumentacja">
+                        <p>Projekt wykonany w ramach <strong>Pracowni Sztuki Pojęciowej</strong> pod opieką prof. Artura Tajbera.</p>
+                        <p>Zadanie polegało na stworzeniu kolekcji komunikatów (etap 1), wybraniu z otrzymanego zbioru jednego przykładu (etap 2) i sformułowaniu KONTR-KOMUNIKATU zgodnie z obraną metodą działania.</p>
+
+                        <div class="pharma-pdf">
+                            <iframe src="projekty/kontr-komunikat/notatki.pdf" title="Notatki do projektu Kontr-komunikat"></iframe>
+                        </div>
+
+                        <p class="pharma-part">1/2</p>
+                        <img class="pharma-poster" src="projekty/kontr-komunikat/kontrkomunikat 1 .png" alt="Kontr-komunikat — ulotka farmaceutyczna 1">
+                        <div class="pharma-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/QoN_n0GiThg?si=10o6hXPan8eyEFu6" title="Kontr-komunikat — dokumentacja 1/2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p class="pharma-part">2/2</p>
+                        <img class="pharma-poster" src="projekty/kontr-komunikat/kontrkomunikat 2.png" alt="Kontr-komunikat — ulotka farmaceutyczna 2">
+                        <div class="pharma-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/6gbyCbyyXDI?si=noZDb9F05nzazgMj" title="Kontr-komunikat — dokumentacja 2/2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p>notatki, kolekcja komunikatów</p>
+                        <div class="pharma-pdf">
+                            <iframe src="projekty/kontr-komunikat/notatki2.pdf" title="Notatki i kolekcja komunikatów"></iframe>
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isKatharsisProject) {
+            document.body.classList.add("project-katharsis");
+
+            const cover = document.createElement("section");
+            cover.className = "katharsis-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="katharsis-story">
+                    <header class="katharsis-intro">
+                        <dl class="katharsis-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>fotografiki</dd></div>
+                            <div>
+                                <dt>wystawy</dt>
+                                <dd>24.05.-07.06.2024 <strong><em>ŻYCIE JEST NOWELĄ</em></strong> w ramach festiwalu Eco Make Stories, Galeria Hol, Budynek CPM Akademii Sztuk Pięknych w Łodzi, ul. Wojska Polskiego 121</dd>
+                            </div>
+                        </dl>
+                        <img class="katharsis-exhibition-image" src="projekty/katharsis/całość_wystawa.jpg" alt="Całość wystawy Życie jest nowelą">
+                    </header>
+
+                    <section class="katharsis-copy" aria-label="Opis projektu">
+                        <p>to seria 9 grafik, które nazywam "sztuką chwili". to dokumentacja pewnego zdarzenia, ukryta pod masą "upiększaczy" w postaci kiczowatych naklejek, wzorków, obrazków, dostępnych w darmowych edytorach zdjęć. dzięki opatrzeniu fotografii w groteskowe frazy motywacyjne, obrazy przypominają popularną internetowo formę wyrazu, będącą nośnikiem odczuć specyficznych dla pokolenia "z".</p>
+
+                        <div class="katharsis-gallery" aria-label="Dziewięć grafik">
+                            <img src="projekty/katharsis/1.jpg" alt="Grafika 1 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/2.jpg" alt="Grafika 2 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/3.jpg" alt="Grafika 3 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/4.jpg" alt="Grafika 4 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/5.jpg" alt="Grafika 5 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/6.jpg" alt="Grafika 6 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/7.jpg" alt="Grafika 7 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/8.jpg" alt="Grafika 8 z serii puste mieszkanie po imprezie">
+                            <img src="projekty/katharsis/9.jpg" alt="Grafika 9 z serii puste mieszkanie po imprezie">
+                        </div>
+
+                        <p>projekt stanowi przede wszystkim pole do refleksji nad istotą kontekstu, w odbiorze danej pracy artystycznej, tzn. kiedy zdjęcia zaśmieconego mieszkania mogą stać się sztuką?</p>
+                        <img class="katharsis-final-image" src="projekty/katharsis/grafika_wystawa.jpg" alt="Grafika wystawowa">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isWeseleProject) {
+            document.body.classList.add("project-wesele");
+
+            const cover = document.createElement("section");
+            cover.className = "wesele-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="wesele-story">
+                    <header class="wesele-intro">
+                        <dl class="wesele-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>animacja 3d</dd></div>
+                        </dl>
+                        <img class="wesele-thumbnail" src="projekty/wesele y2k/minaturka.png" alt="wesele_y2k">
+                    </header>
+
+                    <section class="wesele-copy" aria-label="Opis projektu">
+                        <div class="wesele-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/radBeNNI3QQ?si=m6v2Du_ng_3ST_Ax" title="wesele_y2k — animacja 3d" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p>Przestrzeń 3D przedstawiająca miejsce akcji oraz bohaterów słynnego dramatu Stanisława Wyspiańskiego "Wesele", jednak zachowana w estetyce wczesnych lat 2000, nawiązuje do zjawiska KATASTROFIZMU KOŃCA WIEKU. Termin charakterystyczny zarówno dla <a href="https://pl.wikipedia.org/wiki/Dekadentyzm" target="_blank" rel="noopener">dekadentyzmu młodopolskiego</a> jak i problemu <a href="https://pl.wikipedia.org/wiki/Problem_roku_2000" target="_blank" rel="noopener">y2k millenium bug</a>.</p>
+
+                        <img class="wesele-models" src="projekty/wesele y2k/modele.png" alt="Modele 3D postaci">
+                        <p>Modele 3D postaci zostały wyrenderowane przez AI na podstawie moich rysunków, stworzonych w 2020 roku. Natomiast model 3D chaty bronowickiej pochodzi ze strony <a href="https://muzea.malopolska.pl/en/objects-list/361" target="_blank" rel="noopener">Wirtualne Muzea Małopolski</a>, do którego dodałam własne tekstury.</p>
+
+                        <p class="wesele-notes-heading">Notatki</p>
+                        <div class="wesele-pdf">
+                            <iframe src="projekty/wesele y2k/Wesele_y2k_projekt.pdf" title="Notatki do projektu wesele_y2k"></iframe>
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isPomidorProject) {
+            document.body.classList.add("project-pomidor");
+
+            const cover = document.createElement("section");
+            cover.className = "pomidor-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="pomidor-story">
+                    <header class="pomidor-intro">
+                        <dl class="pomidor-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>stream art</dd></div>
+                            <div><dt>współautorzy</dt><dd>Michał Cygnar, Filip Kargul, Maja Paciejewska, Jacek Pawlak, Sun Xiaohan</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="pomidor-copy" aria-label="Opis projektu">
+                        <img class="pomidor-image" src="projekty/pomidor/zdj1.png" alt="Eksperymenty z pomidorem — zdjęcie 1">
+                        <p>Praca StreamArt o charakterze performatywnym wykonana w ramach Pracowni Praktyk Strumieniowych.</p>
+                        <p>Celem działania było eksperymentowanie z pojęciem GOTOWANIA, w znaczeniu dosłownym (przyrządzaniu wszelakich form wyrobów pomidorowych), jak i rozumianym jako "tworzenie czegoś wspólnie".</p>
+
+                        <div class="pomidor-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/65zoTL1VVqA?si=hMqAkLozzcCZlu0W" title="Eksperymenty z pomidorem — dokumentacja wideo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p>Nagrania powstawały w czasie rzeczywistym, wszystkie efekty specjalnie zostały wykonane w momencie nagrywania z użyciem programu vMix. Postprodukcja dotyczyła jedynie wybrania najciekawszych momentów i montażu poszczególnych klipów.</p>
+
+                        <div class="pomidor-pair">
+                            <img src="projekty/pomidor/zdj2.png" alt="Eksperymenty z pomidorem — zdjęcie 2">
+                            <img src="projekty/pomidor/zdj3.png" alt="Eksperymenty z pomidorem — zdjęcie 3">
+                        </div>
+                        <div class="pomidor-pair">
+                            <img src="projekty/pomidor/zdj4.png" alt="Eksperymenty z pomidorem — zdjęcie 4">
+                            <img src="projekty/pomidor/zdj5.png" alt="Eksperymenty z pomidorem — zdjęcie 5">
+                        </div>
+                        <div class="pomidor-pair">
+                            <img src="projekty/pomidor/zdj6.png" alt="Eksperymenty z pomidorem — zdjęcie 6">
+                            <img src="projekty/pomidor/zdj7.png" alt="Eksperymenty z pomidorem — zdjęcie 7">
+                        </div>
+
+                        <p>Projekt miał przede wszystkim nauczyć nas pracy wspólnej w przestrzeni studia Stream-Art. Działanie posiadało wstępny scenariusz zawierający przede wszystkim "pomidorowy research", jednak było głównie improwizowane.</p>
+
+                        <div class="pomidor-pdf">
+                            <iframe src="projekty/pomidor/notatki.pdf" title="Notatki do projektu eksperymenty z pomidorem"></iframe>
+                        </div>
+
+                        <div class="pomidor-pair">
+                            <img src="projekty/pomidor/zdj8.png" alt="Eksperymenty z pomidorem — zdjęcie 8">
+                            <img src="projekty/pomidor/zdj9.png" alt="Eksperymenty z pomidorem — zdjęcie 9">
+                        </div>
+                        <div class="pomidor-pair">
+                            <img src="projekty/pomidor/zdj10.png" alt="Eksperymenty z pomidorem — zdjęcie 10">
+                            <img src="projekty/pomidor/zdj11.png" alt="Eksperymenty z pomidorem — zdjęcie 11">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isStratyfikacjaProject) {
+            document.body.classList.add("project-stratyfikacja");
+
+            const cover = document.createElement("section");
+            cover.className = "stratyfikacja-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="stratyfikacja-story">
+                    <header class="stratyfikacja-intro">
+                        <dl class="stratyfikacja-meta">
+                            <div><dt>data powstania</dt><dd>2023-2024</dd></div>
+                            <div><dt>technika</dt><dd>tekst, wideo</dd></div>
+                        </dl>
+                        <img class="stratyfikacja-remix-image" src="projekty/stratyfikacja/remiks_foto1.jpg" alt="Stratyfikacja — fotografia remiksu">
+                    </header>
+
+                    <section class="stratyfikacja-copy" aria-label="Opis projektu">
+                        <p>Projekt obejmujący cykl prac semestralnych wykonanych w ramach Pracowni Transmediów na Wydziale Intermediów ASP w Krakowie. Konsekwentnie rozpoczynając od prac tekstowych, scenariuszy przeszliśmy do materiałów wideo o różnym charakterze i formie.</p>
+
+                        <h2>definicja słowa "stratyfikacja"</h2>
+                        <p>Gdy obcujemy z pracą natury artystycznej, nie możemy patrzeć na nią jedynie całościowo, ani powierzchownie. Chociaż pierwsze wrażenie może być dla nas znaczące, powinniśmy zagłębić się bardziej, odkryć nowe warstwy i motywy stojące za każdym elementem. Nic nie jest tak proste, tak jednoznaczne. Interpretacja niesie za sobą odkrywanie kolejnych tematów, jakie praca porusza, kolejnych historii, doświadczeń osobistych. I ta filozofia wychodzi poza ramy samej sztuki. Dotyczy życia w ogóle. Dorastania - tworzenia nowych warstw siebie, odkrywanie tego co w środku, rozbudowanie swojej osobowości. Za każdym czynem stoi bogate doświadczenie. To nasze decyzje, to my sami jesteśmy UWARSTWIENI, jak i świat wokół nas. Nic nie jest zero-jedynkowe. Tym właśnie jest dla mnie STRATYFIKACJA, wielopoziomowością świata otaczającego nas - fizycznego jak i metafizycznego.</p>
+
+                        <h2>scenariusz 1</h2>
+                        <div class="stratyfikacja-pdf">
+                            <iframe src="projekty/stratyfikacja/scenariusz1.pdf" title="Scenariusz 1 projektu Stratyfikacja"></iframe>
+                        </div>
+
+                        <h2>wideo 1 / jedno-ujęcie</h2>
+                        <div class="stratyfikacja-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/5WhpgLLwlRg?si=eo6oXw7z1sweBqTu" title="Wideo 1 — jedno-ujęcie" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <h2>scenariusz 2 / abstrakcyjny</h2>
+                        <div class="stratyfikacja-pdf">
+                            <iframe src="projekty/stratyfikacja/scenariusz2.pdf" title="Scenariusz 2 — abstrakcyjny"></iframe>
+                        </div>
+
+                        <h2>wideo 2 / abstrakcyjne</h2>
+                        <div class="stratyfikacja-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/pDNSjkrgQTk?si=qwd34_SHrHQ-k-PV" title="Wideo 2 — abstrakcyjne" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <h2>wideo 3 / remiks</h2>
+                        <div class="stratyfikacja-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/OyKAZvfoZa0?si=MeVNQMfb4bkTK_rX" title="Wideo 3 — remiks" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <h2>wideo 4 / interwencja</h2>
+                        <div class="stratyfikacja-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/moLachL639E?si=utCwu36lv7ejOIBm" title="Wideo 4 — interwencja" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <h2>wideo 5 / baza danych</h2>
+                        <div class="stratyfikacja-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/IkTh_hM1w7I?si=yv09Ota8JJrG-dtQ" title="Wideo 5 — baza danych" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="stratyfikacja-unused-images" aria-label="Pozostałe fotografie">
+                            <img src="projekty/stratyfikacja/remiks_foto2.jpg" alt="Fotografia remiksu — druga">
+                            <img src="projekty/stratyfikacja/abstrakcyjne_foto.jpg" alt="Fotografia abstrakcyjna">
+                            <img src="projekty/stratyfikacja/baza_foto1.jpg" alt="Fotografia bazy danych — pierwsza">
+                            <img src="projekty/stratyfikacja/baza_foto2.jpg" alt="Fotografia bazy danych — druga">
+                            <img src="projekty/stratyfikacja/baza_foto_3.png" alt="Fotografia bazy danych — trzecia">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isDaughterProject) {
+            document.body.classList.add("project-daughter");
+
+            const cover = document.createElement("section");
+            cover.className = "daughter-cover";
+            cover.innerHTML = `<h1><span>córka TAKIEJ!</span><span>matki</span></h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="daughter-story">
+                    <header class="daughter-intro">
+                        <dl class="daughter-meta">
+                            <div><dt>data powstania</dt><dd>2023-2024</dd></div>
+                            <div><dt>technika</dt><dd>obiekt, zin</dd></div>
+                            <div class="daughter-exhibition">
+                                <dt>wystawy</dt>
+                                <dd>06 - 07.04.2024 <a href="https://www.facebook.com/events/325886760129969/?acontext=%257B%2522event_action_history%2522%253A%5B%257B%2522surface%2522%253A%2522external_search_engine%2522%257D%252C%257B%2522mechanism%2522%253A%2522attachment%2522%252C%2522surface%2522%253A%2522newsfeed%2522%257D%5D%252C%2522ref_notif_type%2522%253Anull%257D&locale=pl_PL" target="_blank" rel="noopener">Patrzenie w Przestrzenie</a>, Galeria Opcja, ul. Berka Joselewicza 23, Kraków</dd>
+                            </div>
+                        </dl>
+                        <img class="daughter-exhibition-image" src="projekty/córka takiej matki/zdjęcie wystawa.jpg" alt="Wystawa córka TAKIEJ! matki">
+                    </header>
+
+                    <section class="daughter-copy" aria-label="Opis projektu">
+                        <p>Praca podejmuje temat przestrzeni intymnej, którą określiłam, jako relacje między mną a moimi przodkiniami: prababcią, babcią i mamą. Projekt powstał w ramach Pracowni Archisfery na Wydziale Intermediów ASP.</p>
+
+                        <h2>dokumentacja procesu</h2>
+                        <div class="daughter-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/I69_PUHW1PE?si=So4c4S10rzV_2ouR" title="Córka TAKIEJ! matki — dokumentacja procesu" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="daughter-installation-pair">
+                            <img src="projekty/córka takiej matki/instalacja.png" alt="Instalacja córka TAKIEJ! matki">
+                            <img src="projekty/córka takiej matki/foto_lalki_instalacja.jpg" alt="Lalki w instalacji córka TAKIEJ! matki">
+                        </div>
+
+                        <section class="daughter-zine" aria-label="Zin">
+                            <h2>ZIN</h2>
+                            <div class="daughter-zine-pages">
+                                <img src="projekty/córka takiej matki/córka_TAKIEJ!_matki_tytuł.jpg" alt="Strona tytułowa zina córka TAKIEJ! matki">
+                                <img src="projekty/córka takiej matki/jakiej.png" alt="Strona zina: jakiej?">
+                                <img src="projekty/córka takiej matki/2.png" alt="Podstawowe informacje o zinie">
+                                <img src="projekty/córka takiej matki/instrukcja.png" alt="Instrukcja obsługi zina">
+                                <img src="projekty/córka takiej matki/4.png" alt="Strona zina: Janina">
+                                <img src="projekty/córka takiej matki/janina1.png" alt="Strona zina: Janina, część pierwsza">
+                                <img src="projekty/córka takiej matki/janina2.png" alt="Strona zina: Janina, część druga">
+                                <img src="projekty/córka takiej matki/maria1.png" alt="Strona zina: Maria, część pierwsza">
+                                <img src="projekty/córka takiej matki/maria2.png" alt="Strona zina: Maria, część druga">
+                                <img src="projekty/córka takiej matki/moodboardmiw.png" alt="Strona zina: moodboard">
+                                <img src="projekty/córka takiej matki/marlena1.png" alt="Strona zina: Marlena, część pierwsza">
+                                <img src="projekty/córka takiej matki/marlena2.png" alt="Strona zina: Marlena, część druga">
+                                <img src="projekty/córka takiej matki/wiktoria.png" alt="Strona zina: Wiktoria">
+                                <img src="projekty/córka takiej matki/wiktoria.lalka.png" alt="Strona zina: Wiktoria i lalka">
+                                <img src="projekty/córka takiej matki/mieszkanie1.png" alt="Strona zina: mieszkanie, część pierwsza">
+                                <img src="projekty/córka takiej matki/mieszkanie2.png" alt="Strona zina: mieszkanie, część druga">
+                                <img src="projekty/córka takiej matki/kolorymy1.png" alt="Strona zina: kolory">
+                                <img src="projekty/córka takiej matki/schodkifull.png" alt="Strona zina: schody">
+                                <img src="projekty/córka takiej matki/kwadratbiały.png" alt="Strona zina: Wiktoria Paszkiewicz">
+                                <img src="projekty/córka takiej matki/kwadrat.png" alt="Ostatnia strona zina">
+                            </div>
+                        </section>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isLasProject) {
+            document.body.classList.add("project-las");
+
+            const cover = document.createElement("section");
+            cover.className = "las-cover";
+            cover.setAttribute("aria-label", "las");
+            cover.innerHTML = "<h1>las</h1>";
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="las-story">
+                    <header class="las-intro">
+                        <dl class="las-meta">
+                            <div><dt>data powstania</dt><dd>2023</dd></div>
+                            <div><dt>technika</dt><dd>dokumentacja fotograficzna interwencji</dd></div>
+                        </dl>
+                        <img class="las-first-image" src="projekty/las/pierwsze.jpg" alt="Interwencja w lesie — pierwsza fotografia">
+                    </header>
+
+                    <section class="las-copy" aria-label="Opis projektu">
+                        <p>Działanie o charakterze performatywnym w skupiało się na pracy w przestrzeni lasu, poszukiwaniu relacji, zaznaczeniu swojego miejsca w tym ekosystemie. Było pierwszym zadaniem wykonywanym w ramach Pracowni Archisfery.</p>
+
+                        <div class="las-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/vEIjVH0IoWo?si=Rs83G3mEzFDAXbt8" title="Las — dokumentacja wideo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="las-gallery" aria-label="Dokumentacja fotograficzna">
+                            <img src="projekty/las/1.jpg" alt="Dokumentacja interwencji w lesie — fotografia 1">
+                            <img src="projekty/las/2.jpg" alt="Dokumentacja interwencji w lesie — fotografia 2">
+                            <img src="projekty/las/3.jpg" alt="Dokumentacja interwencji w lesie — fotografia 3">
+                            <img src="projekty/las/4.jpg" alt="Dokumentacja interwencji w lesie — fotografia 4">
+                            <img src="projekty/las/5.jpg" alt="Dokumentacja interwencji w lesie — fotografia 5">
+                            <img src="projekty/las/6.jpg" alt="Dokumentacja interwencji w lesie — fotografia 6">
+                            <img src="projekty/las/7.jpg" alt="Dokumentacja interwencji w lesie — fotografia 7">
+                            <img src="projekty/las/8.jpg" alt="Dokumentacja interwencji w lesie — fotografia 8">
+                            <img src="projekty/las/9.JPG" alt="Dokumentacja interwencji w lesie — fotografia 9">
+                            <img src="projekty/las/10.jpg" alt="Dokumentacja interwencji w lesie — fotografia 10">
+                            <img src="projekty/las/11.jpg" alt="Dokumentacja interwencji w lesie — fotografia 11">
+                            <img src="projekty/las/12.jpg" alt="Dokumentacja interwencji w lesie — fotografia 12">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isChaosProject) {
+            document.body.classList.add("project-chaos");
+
+            const cover = document.createElement("section");
+            cover.className = "chaos-cover";
+            cover.setAttribute("aria-label", "chaos");
+            cover.innerHTML = "<h1><span>chaos</span></h1>";
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="chaos-story">
+                    <header class="chaos-intro">
+                        <dl class="chaos-meta">
+                            <div><dt>data powstania</dt><dd>2023</dd></div>
+                            <div><dt>technika</dt><dd>cykl fotografik</dd></div>
+                            <div class="chaos-exhibition">
+                                <dt>wystawy</dt>
+                                <dd>21.10.2023 <a href="https://www.sckm.krakow.pl/chaos-wystawa" target="_blank" rel="noopener">CHAOS</a> w ramach Festiwalu Młodych Twórców 2023, ul. Wietora 13, SCKM KRAKÓW</dd>
+                            </div>
+                        </dl>
+                        <img class="chaos-full-image" src="projekty/chaos/całość.jpg" alt="Całość projektu CHAOS — kolaż fotografii">
+                    </header>
+
+                    <section class="chaos-copy" aria-label="Opis projektu">
+                        <p>CHAOS to historie o innym postrzeganiu świata, o dojrzeniu tej drugiej rzeczywistości, innych wymiarów, tego co kryje się pod powłoką codzienności. Fotografki zostały przerobione wyłącznie z użyciem krzywych RGB - dlatego projekt traktuje o zmianach percepcji otaczającego nas świata, o pokazaniu tego, co jest niedostępne dla naszej świadomości przez percepcje ludzkiego oka.</p>
+
+                        <div class="chaos-gallery" aria-label="Fotografie projektu">
+                            <img class="chaos-single" src="projekty/chaos/1.jpg" alt="CHAOS — zdjęcie 1">
+                            <div class="chaos-pair">
+                                <img src="projekty/chaos/zdj2.jpeg" alt="CHAOS — zdjęcie 2">
+                                <img src="projekty/chaos/zdj3.jpg" alt="CHAOS — zdjęcie 3">
+                            </div>
+                            <div class="chaos-pair">
+                                <img src="projekty/chaos/zdj4.jpeg" alt="CHAOS — zdjęcie 4">
+                                <img src="projekty/chaos/zdj5.jpg" alt="CHAOS — zdjęcie 5">
+                            </div>
+                            <div class="chaos-pair">
+                                <img src="projekty/chaos/zdj6.jpeg" alt="CHAOS — zdjęcie 6">
+                                <img src="projekty/chaos/zdj7.jpeg" alt="CHAOS — zdjęcie 7">
+                            </div>
+                            <div class="chaos-pair">
+                                <img src="projekty/chaos/zdj8.jpeg" alt="CHAOS — zdjęcie 8">
+                                <img src="projekty/chaos/zdj9.jpeg" alt="CHAOS — zdjęcie 9">
+                            </div>
+                            <img class="chaos-single" src="projekty/chaos/zdj10.jpeg" alt="CHAOS — zdjęcie 10">
+                            <img class="chaos-single" src="projekty/chaos/zdj11.jpeg" alt="CHAOS — zdjęcie 11">
+                            <img class="chaos-single" src="projekty/chaos/zdj12.jpeg" alt="CHAOS — zdjęcie 12">
+                            <div class="chaos-pair">
+                                <img src="projekty/chaos/zdj13.jpeg" alt="CHAOS — zdjęcie 13">
+                                <img src="projekty/chaos/zdj14.jpeg" alt="CHAOS — zdjęcie 14">
+                            </div>
+                            <img class="chaos-single" src="projekty/chaos/zdj15.jpg" alt="CHAOS — zdjęcie 15">
+                            <img class="chaos-single" src="projekty/chaos/zdj16.jpg" alt="CHAOS — zdjęcie 16">
+                        </div>
+                    </section>
+
+                    <img class="chaos-exhibition-image" src="projekty/chaos/wystawa.jpg" alt="Plakat wystawy CHAOS w SCKM Kraków">
+                </article>
+            `;
+        }
+
+        if (isDesignairProject) {
+            document.body.classList.add("project-designair");
+
+            const cover = document.createElement("section");
+            cover.className = "designair-cover";
+            cover.setAttribute("aria-label", "projekt designair");
+            cover.innerHTML = "<h1><span>projekt designair</span></h1>";
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="designair-story">
+                    <header class="designair-intro">
+                        <dl class="designair-meta">
+                            <div><dt>data powstania</dt><dd>2023</dd></div>
+                            <div><dt>technika</dt><dd>fotografia, ceramika, sitodruk</dd></div>
+                            <div class="designair-exhibitions">
+                                <dt>wystawy</dt>
+                                <dd>
+                                    10-11.05.2023 <a href="https://sof.edu.pl/pl/co-sie-u-nas-dzieje/eventy-i-wystawy/aktualnosci/wystawa-designair-na-kongresie-impact23" target="_blank" rel="noopener">DESIGNAIR</a>, pokaz specjalny w ramach wydarzenia IMPACT'23, MTP, ul. Głogowska 10, Poznań<br>
+                                    24-30.04.2023 <a href="https://wirtualny-spacer.s3.amazonaws.com/designair/index.htm" target="_blank" rel="noopener">DESIGNAIR</a>, w ramach podsumowania warsztatów DesignAIR w School of Form Uniwersytet SWPS, ul. Chodakowska 19/31, Warszawa
+                                </dd>
+                            </div>
+                        </dl>
+                        <img class="designair-logo" src="projekty/designair/logo.png" alt="Logo projektu designAIR">
+                    </header>
+
+                    <section class="designair-copy" aria-label="Opis projektu">
+                        <p>Cykl warsztatów z fotografii, sitodruku oraz ceramiki organizowany przez School of Form Uniwersytetu SWPS w Warszawie we współpracy z firmą Sizeer i Nike.</p>
+                        <p>Spośród zgłoszeń do projektu, wybrano 15 młodych twórców z całej Polski, którzy przez kolejne 3 miesiące spotykali się na zjazdach weekendowych, aby realizować grupowe zadania i indywidualne projekty w temacie AIR.</p>
+
+                        <div class="designair-pair designair-matched-pair" aria-label="Zdjęcia z wystawy">
+                            <img src="projekty/designair/wystawa1.jpg" alt="Wystawa designAIR — fotografia 1">
+                            <img src="projekty/designair/wystawa2.jpeg" alt="Wystawa designAIR — fotografia 2">
+                        </div>
+
+                        <section class="designair-section" aria-label="Fotografia">
+                            <h2>/fotografia/</h2>
+                            <h3>PERSONALNA INHALACJA</h3>
+                            <div class="designair-pair designair-photo-stack">
+                                <img src="projekty/designair/foto1.jpg" alt="Personalna inhalacja — fotografia 1">
+                                <img src="projekty/designair/foto2.jpg" alt="Personalna inhalacja — fotografia 2">
+                            </div>
+                            <h4>A co dla ciebie jest powietrzem?</h4>
+                            <p>W odpowiedzi na powyższe pytanie uczestnicy projektu zapozowali z przedmiotami, które są dla nich szczególnie ważne, stale im towarzyszące i wiążą się z pozytywnymi emocjami — te drobne rzeczy są niczym niezbędny do życia tlen, bez którego codzienność byłaby niemożliwa do przetrwania.</p>
+                            <p>Natomiast moim „powietrzem” są kontakty społeczne – które symbolizują uwiecznieni na zdjęciach przyjaciele. Swoim dziełem chcę powiedzieć odbiorcom: każdy z osobna jest inhalatorem dla innych, wspomagamy się wzajemnie samą swoją obecnością.</p>
+                        </section>
+
+                        <section class="designair-section" aria-label="Sitodruk">
+                            <h2>/sitodruk/</h2>
+                            <h3>smog krakowski/smok wawelski</h3>
+                            <div class="designair-pair designair-matched-pair">
+                                <img src="projekty/designair/sito1.jpeg" alt="Smog krakowski/smok wawelski — sitodruk 1">
+                                <img src="projekty/designair/sito2.jpeg" alt="Smog krakowski/smok wawelski — sitodruk 2">
+                            </div>
+                            <p>Komentarz stanu krakowskiego powietrza, jak i nastrojów panujących w mieście pod postacią sławnego symbolu.</p>
+                        </section>
+
+                        <section class="designair-section" aria-label="Ceramika">
+                            <h2>/ceramika/</h2>
+                            <h3>AIR ON MARS?</h3>
+                            <img class="designair-ceramic" src="projekty/designair/ceramika.jpeg" alt="Ceramiczna praca AIR ON MARS?">
+                            <p>Praca przedstawia właściwości destrukcyjne i korozyjne powietrza. Wyżłobienia symbolizują działanie powietrza, wieloletnie formowanie skał. Z kolei widoczne niedoskonałości budzą skojarzenia z rdzą, która powstaje wskutek korozji. Uwypuklenia i gładkie fragmenty przypominają, że powietrze to zarówno siła, jak i delikatność.</p>
+                        </section>
+
+                        <img class="designair-certificate" src="projekty/designair/certyfikat.jpg" alt="Certyfikat udziału w projekcie designAIR">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isCriticalTextProject) {
+            document.body.classList.add("project-tekst-krytyczny");
+
+            const cover = document.createElement("section");
+            cover.className = "critical-text-cover";
+            cover.setAttribute("aria-label", current.title);
+            cover.innerHTML = '<img src="projekty/tekst krytyczny/tytył.jpg" alt="tekst krytyczny: ontologiczna recenzja zabawek z chińczyka">';
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="critical-text-story">
+                    <header class="critical-text-intro">
+                        <dl class="critical-text-meta">
+                            <div><dt>data powstania</dt><dd>2026</dd></div>
+                            <div><dt>technika</dt><dd>wideo, tekst</dd></div>
+                            <div>
+                                <dt>wystawy</dt>
+                                <dd>08-30.08.2026 OKUPACJA WOZOWNI — wystawa porezydencyjna, Galeria Wozownia, ul. Rabiańska 20, Toruń</dd>
+                            </div>
+                        </dl>
+                        <img class="critical-text-first-image" src="projekty/tekst krytyczny/1.jpg" alt="Tekst krytyczny — zdjęcie 1">
+                    </header>
+
+                    <section class="critical-text-copy" aria-label="Dokumentacja projektu">
+                        <p>wszystkie info w filmiku :)</p>
+
+                        <div class="critical-text-video">
+                            <iframe src="https://www.youtube.com/embed/-LgNxngg-3g?si=RfT62i9Uk7VlPNOD" title="Tekst krytyczny: ontologiczna recenzja zabawek z chińczyka — dokumentacja wideo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <section class="critical-text-document" aria-label="Plik PDF">
+                            <iframe src="projekty/tekst krytyczny/TEKST KRYTYCZNY.pdf" title="Tekst krytyczny — plik PDF"></iframe>
+                            <a href="projekty/tekst krytyczny/TEKST KRYTYCZNY.pdf" target="_blank" rel="noopener">Otwórz PDF w osobnej karcie</a>
+                        </section>
+
+                        <div class="critical-text-gallery" aria-label="Pozostałe zdjęcia projektu">
+                            <img src="projekty/tekst krytyczny/zdj2.jpg" alt="Tekst krytyczny — zdjęcie 2">
+                            <img src="projekty/tekst krytyczny/zdj3.jpg" alt="Tekst krytyczny — zdjęcie 3">
+                            <div class="critical-text-pair">
+                                <img src="projekty/tekst krytyczny/zdj4.jpg" alt="Tekst krytyczny — zdjęcie 4">
+                                <img src="projekty/tekst krytyczny/zdj5.jpg" alt="Tekst krytyczny — zdjęcie 5">
+                            </div>
+                            <img src="projekty/tekst krytyczny/zdj6.jpg" alt="Tekst krytyczny — zdjęcie 6">
+                            <img src="projekty/tekst krytyczny/zdj7.jpg" alt="Tekst krytyczny — zdjęcie 7">
+                            <img src="projekty/tekst krytyczny/zdj8.jpg" alt="Tekst krytyczny — zdjęcie 8">
+                            <img src="projekty/tekst krytyczny/zdj9.jpg" alt="Tekst krytyczny — zdjęcie 9">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isGoodnightJesusProject) {
+            document.body.classList.add("project-dobranoc-dream");
+
+            const cover = document.createElement("section");
+            cover.className = "goodnight-dream-cover";
+            cover.innerHTML = `<h1>${current.title}</h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="goodnight-dream-story">
+                    <header class="goodnight-dream-intro">
+                        <dl class="goodnight-dream-meta">
+                            <div><dt>data powstania</dt><dd>2026</dd></div>
+                            <div><dt>technika</dt><dd>wideo</dd></div>
+                            <div><dt>publikacja</dt><dd>magazyn szkice</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="goodnight-dream-copy" aria-label="Opis projektu">
+                        <div class="goodnight-dream-video">
+                            <iframe src="https://www.youtube.com/embed/Mm0GgIeRJJ8?si=Tg7N8sbjUQbNo5Xb" title="Dobranoc panie jezu, howdy my wild west dream — wideo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p>Manifest nowej ścieżki mojej praktyki artystycznej, jednocześnie próba odcięcia się od przeszłych zainteresowań w pracach artystycznych (tematy religijne), która oczywiście jest w pełni niemożliwa (dyplom zawsze za mną chodzi).</p>
+
+                        <p>Projekt ma charakter oniryczny, stanowiąc surrealistyczne wyobrażenie — sen o dzikim zachodzie (poprzez wykorzystanie symboliki koni oraz w autorskiej warstwie dźwiękowej).</p>
+
+                        <img class="goodnight-dream-horse" src="projekty/wild west dream/kon chyba.png" alt="Koń — ilustracja do projektu">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isGirlsWorldProject) {
+            document.body.classList.add("project-girls-world");
+
+            const cover = document.createElement("section");
+            cover.className = "girls-world-cover";
+            cover.setAttribute("aria-label", "Girl's World");
+            cover.innerHTML = `
+                <img src="projekty/girl's world/tytuł.png" alt="Girl's World">
+            `;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="girls-world-story">
+                    <header class="girls-world-intro">
+                        <dl class="girls-world-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>prezentacja PowerPoint2007, dokumentacja wideo bez dźwięku</dd></div>
+                            <div class="girls-world-exhibitions">
+                                <dt>wystawy</dt>
+                                <dd>
+                                    07-09.03.2025 <strong><em>DIAGNOZA: KOBIETA</em></strong>, Mała Zbrojownia, Plac Wałowy 15, Gdańsk<br>
+                                    26.09-03.11.2024 <strong><em>GLOW DOWN</em></strong> w ramach festiwalu Fringe Warszawa, Windowlicker - Nowy Bazar Różyckiego, Warszawa
+                                </dd>
+                            </div>
+                        </dl>
+                    </header>
+
+                    <section class="girls-world-copy" aria-label="Opis projektu">
+                        <div class="girls-world-video">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/QDr6Zz7RID4?si=W-xmjdlxqkkKUpMS" title="Girl's World — dokumentacja wideo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p><strong>GIRL'S WORLD</strong> to praca intermedialna w formie prezentacji PowerPoint 2007, która ma na celu wgląd w życie "normalnej dziewczyny". Jest to ironiczna, groteskowa forma wyrazu odnosząca się do internetowych trendów często oznaczanych hasztagami #girlhood #girlythings #girldinner #imjustagirl. Głównym elementem pracy są zdjęcia mojej rzeczywistości, nieidealne, chaotyczne, a jednocześnie bardzo realne, bo przecież każdy ma podobne w swojej rolce aparatu. Przez ukazanie tej prawdziwej "brudnej" rzeczywistości, pragnę znaleźć piękno w tym, co nieestetyczne, nieprawidłowe, potoczne.</p>
+
+                        <div class="girls-world-image-grid">
+                            <img class="girls-world-image" src="projekty/girl's world/2.png" alt="Girl's World — plansza 2">
+                            <img class="girls-world-image" src="projekty/girl's world/1.png" alt="Girl's World — plansza 1">
+                            <img class="girls-world-image" src="projekty/girl's world/3.png" alt="Girl's World — plansza 3">
+                            <img class="girls-world-image" src="projekty/girl's world/4.png" alt="Girl's World — plansza 4">
+                        </div>
+
+                        <p>Praca brała udział w wystawie GLOW DOWN organizowanej w Windowlicker Nowy Bazar Różyckiego w ramach festiwalu Fringe Warszawa 2024.</p>
+
+                        <img class="girls-world-exhibition girls-world-fringe" src="projekty/girl's world/fringe.jpg" alt="Wystawa Fringe Warszawa 2024">
+                        <div class="girls-world-exhibition-pair">
+                            <img src="projekty/girl's world/diagnoza-1.jpg" alt="Wystawa Diagnoza: Kobieta — zdjęcie 1">
+                            <img src="projekty/girl's world/diagnoza-2.jpg" alt="Wystawa Diagnoza: Kobieta — zdjęcie 2">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isPatoPrzedszkoleProject) {
+            document.body.classList.add("project-pato-przedszkole");
+
+            const cover = document.createElement("section");
+            cover.className = "pato-przedszkole-cover";
+            cover.setAttribute("aria-label", "PATO PRZEDSZKOLE");
+            cover.innerHTML = `
+                <img src="projekty/pato-przedszkole/tytuł1.gif" alt="PATO">
+                <img src="projekty/pato-przedszkole/tytuł2.gif" alt="PRZEDSZKOLE">
+            `;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="pato-przedszkole-story">
+                    <header class="pato-przedszkole-intro">
+                        <dl class="pato-przedszkole-meta">
+                            <div><dt>data powstania</dt><dd>2025</dd></div>
+                            <div><dt>technika</dt><dd>instalacja site-specific, fotografia</dd></div>
+                            <div><dt>współautorzy</dt><dd>Maja Paciejewska-Nowakowska, Jacek Pawlak</dd></div>
+                            <div>
+                                <dt>wystawy</dt>
+                                <dd>24.10–26.10.2025 GO LOCAL Poznań Design Festiwal, Stary Browar, ul. Półwiejska 42, Poznań</dd>
+                            </div>
+                        </dl>
+                    </header>
+
+                    <section class="pato-przedszkole-copy" aria-label="Dokumentacja projektu">
+                        <img class="pato-przedszkole-image" src="projekty/pato-przedszkole/1.JPG" alt="PATO PRZEDSZKOLE — zdjęcie 1">
+
+                        <h2>dokumentacja wideo</h2>
+                        <div class="pato-przedszkole-video">
+                            <iframe src="https://www.youtube.com/embed/PNw7tL66ff8?si=8n0H0ustKKIhCknB" title="PATO PRZEDSZKOLE — dokumentacja wideo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="pato-przedszkole-gallery" aria-label="Pozostałe zdjęcia projektu">
+                            <img src="projekty/pato-przedszkole/2.JPG" alt="PATO PRZEDSZKOLE — zdjęcie 2">
+                            <img src="projekty/pato-przedszkole/3.JPG" alt="PATO PRZEDSZKOLE — zdjęcie 3">
+                            <img src="projekty/pato-przedszkole/4.JPG" alt="PATO PRZEDSZKOLE — zdjęcie 4">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isAcconciProject) {
+            document.body.classList.add("project-acconci");
+
+            const cover = document.createElement("section");
+            cover.className = "acconci-cover";
+            cover.setAttribute("aria-label", "Vito Acconci — aktualizacja");
+            cover.innerHTML = `
+                <img src="projekty/acconci_aktualizacja/tytuł_1.gif" alt="Vito Acconci">
+                <img src="projekty/acconci_aktualizacja/tytuł_2.gif" alt="aktualizacja">
+            `;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="acconci-story">
+                    <header class="acconci-intro">
+                        <dl class="acconci-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>tekst, wideo, performans dokamerowy</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="acconci-copy" aria-label="Opis projektu">
+                        <p>Aktualizacja pracy „Theme Song” Vito Acconciego z 1973 roku wykonana w ramach Pracowni Sztuki Pojęciowej. Założeniem działania było zachowanie idei artysty oraz oryginalnej treści wideo, przy modyfikacji kontekstem.</p>
+
+                        <img class="acconci-process" src="projekty/acconci_aktualizacja/proces_napis.gif" alt="Proces">
+
+                        <section class="acconci-stage" aria-labelledby="acconci-stage-one">
+                            <h2 id="acconci-stage-one">Pierwszy etap // KWERENDA</h2>
+                            <p>Wybór 3 prac artystycznych o charakterze sztuki pojęciowej/konceptualnej.</p>
+                            <div class="acconci-pdf">
+                                <iframe src="projekty/acconci_aktualizacja/kwerenda.pdf" title="Kwerenda — wybór prac artystycznych"></iframe>
+                            </div>
+                        </section>
+
+                        <section class="acconci-stage" aria-labelledby="acconci-stage-two">
+                            <h2 id="acconci-stage-two">Drugi etap // KLASYFIKACJA</h2>
+                            <p>Dokonanie wartościowania wszystkich prac przywołanych przez koleżanki i kolegów z roku.</p>
+                            <img class="acconci-ranking-text" src="projekty/acconci_aktualizacja/tekst ranking.png" alt="Tekst rankingu prac artystycznych">
+                            <img class="acconci-ranking-gif" src="projekty/acconci_aktualizacja/ranking.gif" alt="Ranking prac artystycznych">
+
+                            <div class="acconci-ranking-frame" id="ranking-artystow" tabindex="-1">
+                                <div class="acconci-video">
+                                    <iframe src="https://www.youtube.com/embed/qyRU42bPbUw?si=ttfjMDfntXrVowoq" title="Ranking artystów — dokumentacja wideo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="acconci-stage" aria-labelledby="acconci-stage-three">
+                            <h2 id="acconci-stage-three">Trzeci etap // WYBÓR utworu do AKTUALIZACJI</h2>
+                            <p>Własną metodą.</p>
+                            <img class="acconci-choice" src="projekty/acconci_aktualizacja/wybór.png" alt="Wybór utworu do aktualizacji">
+                        </section>
+
+                        <section class="acconci-stage" aria-labelledby="acconci-stage-four">
+                            <h2 id="acconci-stage-four">Czwarty etap // AKTUALIZACJA</h2>
+                            <div class="acconci-video">
+                                <iframe src="https://www.youtube.com/embed/oOyWdbe4Ivk?si=V7SqMEr3KTq8rppe" title="Aktualizacja Theme Song — dokumentacja wideo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                            <p>Najistotniejsza jest zmiana płci performera, co znacząco wpływa na odbiór pracy. Dodatkowo nowa forma została osadzona w przestrzeni mediów społecznościowych, gdzie do efektywnego odbioru, niezbędnym było skrócenie czasu trwania wideo (do kilkunastu sekund/max. minuty), format 9:16 oraz użycie masy popularnych filtrów.</p>
+                        </section>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isMorzeProject) {
+            document.body.classList.add("project-morze");
+
+            const cover = document.createElement("section");
+            cover.className = "morze-cover";
+            cover.innerHTML = "<h1>morze</h1>";
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="morze-story">
+                    <header class="morze-intro">
+                        <dl class="morze-meta">
+                            <div><dt>data powstania</dt><dd>2024</dd></div>
+                            <div><dt>technika</dt><dd>wideopoezja</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="morze-part" aria-labelledby="morze-part-one">
+                        <h2 id="morze-part-one">1/2</h2>
+                        <img src="projekty/morze/1.png" alt="morze — część 1">
+                        <div class="morze-video">
+                            <iframe src="https://www.youtube.com/embed/-PwQL4vEb1A?si=kJHuGONTuAImN13H" title="morze — wideopoezja, część 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </section>
+
+                    <section class="morze-part" aria-labelledby="morze-part-two">
+                        <h2 id="morze-part-two">2/2</h2>
+                        <img src="projekty/morze/2.png" alt="morze — część 2">
+                        <div class="morze-video">
+                            <iframe src="https://www.youtube.com/embed/pNDqIkHRwPA?si=uRAhnrai0qSEyQfR" title="morze — wideopoezja, część 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <img src="projekty/morze/3.png" alt="morze — obraz 3">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isRobakiProject) {
+            document.body.classList.add("project-robaki");
+
+            const cover = document.createElement("section");
+            cover.className = "robaki-cover";
+            cover.setAttribute("aria-label", current.title);
+            cover.innerHTML = `<h1><span>${current.title}</span></h1>`;
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="robaki-story">
+                    <header class="robaki-intro">
+                        <dl class="robaki-meta">
+                            <div><dt>data powstania</dt><dd>2023</dd></div>
+                            <div><dt>technika</dt><dd>dokumentacja foto + wideo performansu</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="robaki-copy" aria-label="Dokumentacja performansu">
+                        <div class="robaki-video">
+                            <iframe src="https://www.youtube.com/embed/AwtTgw28v9Y?si=3K4b5YeFMRa5RgqA" title="Unia Europejska każe nam jeść robaki — dokumentacja wideo performansu" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+
+                        <p>Projekt dotyka problemu manipulacji w mediach, szczególnie widocznej w propagandowych reportażach TVP w 2023 roku, które często stawały się powodem wielu sporów wewnątrz polskich rodzin.</p>
+                        <img src="projekty/robaki/1.jpg" alt="Dokumentacja performansu — zdjęcie 1">
+
+                        <p>Performans odnosi się do konkretnego reportażu Wiadomości TVP z dnia 20 lutego 2023 roku, który był ponownie wyświetlany jeszcze przez kolejny miesiąc. Ma podjąć dialog, zwrócić uwagę na działania telewizji polskiej, zakłamanie, manipulację i chęć wywołania podziałów i konfliktów.</p>
+                        <p>W tle wykorzystany został utwór <em>Transformation</em> autorstwa Andrzeja Trzaskowskiego – ojca Rafała Trzaskowskiego, którego nazwisko bardzo często pada w przytoczonym reportażu.</p>
+
+                        <div class="robaki-gallery" aria-label="Pozostałe zdjęcia performansu">
+                            <img src="projekty/robaki/2.jpg" alt="Dokumentacja performansu — zdjęcie 2">
+                            <img src="projekty/robaki/3.jpg" alt="Dokumentacja performansu — zdjęcie 3">
+                        </div>
+                    </section>
+                </article>
+            `;
+        }
+
+        if (isKibolProject) {
+            document.body.classList.add("project-kibol");
+
+            const cover = document.createElement("section");
+            cover.className = "kibol-cover";
+            cover.innerHTML = "<h1>kibol</h1>";
+            document.querySelector(".top").after(cover);
+
+            const projectContainer = document.querySelector(".project-container");
+            projectContainer.innerHTML = `
+                <article class="kibol-story">
+                    <header class="kibol-intro">
+                        <dl class="kibol-meta">
+                            <div><dt>data powstania</dt><dd>2023</dd></div>
+                            <div><dt>technika</dt><dd>fotografia</dd></div>
+                        </dl>
+                    </header>
+
+                    <section class="kibol-copy" aria-label="Projekt fotograficzny">
+                        <div class="kibol-gallery" aria-label="Fotografie 1–2">
+                            <img src="projekty/kibol/1.jpg" alt="kibol — zdjęcie 1">
+                            <img src="projekty/kibol/2.jpg" alt="kibol — zdjęcie 2">
+                        </div>
+
+                        <section class="kibol-intertitle">
+                            <h2>ustawka</h2>
+                            <p>Siła fizyczna w bójkach, zamieszkach, rozbojach.</p>
+                            <p>Siła psychiczna w słowach, ubiorze, wizerunku.</p>
+                        </section>
+                        <img class="kibol-image" src="projekty/kibol/3.jpg" alt="kibol — zdjęcie 3">
+
+                        <section class="kibol-intertitle kibol-intertitle-red">
+                            <h2>ustawka</h2>
+                            <p>Codzienność miejsc, z których pochodzimy, a o których zapominamy.</p>
+                            <p>Podział. Odcięcie. Wyparcie.</p>
+                        </section>
+
+                        <img class="kibol-image" src="projekty/kibol/4.jpg" alt="kibol — zdjęcie 4">
+                        <img class="kibol-image" src="projekty/kibol/5.jpg" alt="kibol — zdjęcie 5">
+                        <div class="kibol-gallery kibol-pair" aria-label="Fotografie 6–7">
+                            <img src="projekty/kibol/6.jpg" alt="kibol — zdjęcie 6">
+                            <img src="projekty/kibol/7.jpg" alt="kibol — zdjęcie 7">
+                        </div>
+                        <img class="kibol-image" src="projekty/kibol/8.jpg" alt="kibol — zdjęcie 8">
+                        <img class="kibol-image" src="projekty/kibol/9.jpg" alt="kibol — zdjęcie 9">
+
+                        <div class="kibol-description">
+                            <p>Projekt fotograficzny traktuje o środowiskach kibolskich, pochodzących z naszych rodzinnych miast.</p>
+                            <p>Mówi o sile tych ugrupowań, widocznej w przestrzeni miejskiej.</p>
+                            <p>Mówi o naszych „korzeniach”, których próbujemy się wyzbyć.</p>
+                            <p>Mówi o dostrzeżeniu piękna w tym, co już dawno nauczyliśmy się ignorować.</p>
+                        </div>
+
+                        <img class="kibol-image" src="projekty/kibol/11.jpg" alt="kibol — zdjęcie 11">
+                        <img class="kibol-image" src="projekty/kibol/12.jpg" alt="kibol — zdjęcie 12">
+                    </section>
+                </article>
+            `;
+        }
+
+        if (projectJumpTarget) {
+            requestAnimationFrame(() => {
+                requestAnimationFrame(() => {
+                    document.getElementById(projectJumpTarget)?.scrollIntoView();
+                });
+            });
+        }
     </script>
+    <script src="i18n.js"></script>
 
     <section class="background-reveal" aria-label="tlo strony"></section>
 

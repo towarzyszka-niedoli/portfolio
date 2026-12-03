@@ -1,153 +1,99 @@
 :root {
     --page-bg: var(--yellow);
-    --page-text: var(--black);
+    --page-text: var(--blue);
     --menu-bg: var(--yellow);
     --page-bg-image: url("tło_projekty.jpg");
 }
 
 .projects-page {
     display: grid;
-    grid-template-columns: minmax(260px, 30%) minmax(0, 1fr);
-    gap: 28px;
-    align-items: start;
-    min-height: auto;
+    grid-template-columns: minmax(220px, 26%) minmax(0, 1fr);
+    gap: 0;
+    align-items: stretch;
+    min-height: 0;
 }
 
 .years-panel,
 .selected-projects {
     background: var(--yellow);
-    color: var(--black);
+    color: var(--yellow);
 }
 
 .years-panel {
-    min-height: calc(100vh - 118px);
-    padding: clamp(20px, 4vw, 74px) clamp(16px, 3vw, 40px);
-    position: sticky;
-    top: 38px;
+    display: grid;
+    grid-template-rows: repeat(4, min-content);
+    align-content: start;
+    gap: 0;
+    min-height: 0;
+    padding: 0;
+    background: transparent;
 }
 
 .selected-projects {
-    min-height: auto;
-    padding: 12px clamp(22px, 5vw, 92px) clamp(38px, 6vw, 110px);
+    min-height: 0;
+    padding: 12px clamp(18px, 3vw, 48px) clamp(20px, 3vw, 36px);
+    background-image: url("projekty_container (2).jpg");
+    background-position: top left;
+    background-repeat: repeat;
+    background-size: auto;
 }
 
 .selected-projects h1 {
-    margin: 0 0 clamp(38px, 8vw, 92px);
-    color: var(--black);
-    font-size: clamp(24px, 3vw, 46px);
+    margin: 0 0 clamp(16px, 2.6vw, 32px);
+    color: var(--yellow);
+    font-size: clamp(18px, 2vw, 30px);
     line-height: 1;
     text-align: center;
 }
 
-.projects-container {
+.project-grid {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: clamp(44px, 5vw, 68px);
-}
-
-.project-item {
-    background: var(--black);
-    color: var(--yellow);
-    border: 3px solid var(--black);
-    padding: clamp(20px, 3vw, 40px);
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: clamp(20px, 3vw, 32px);
-}
-
-.project-header {
-    display: flex;
-    justify-content: space-between;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: center;
-    gap: 20px;
-    border-bottom: 2px solid var(--yellow);
-    padding-bottom: clamp(12px, 2vw, 18px);
+    gap: clamp(16px, 2.2vw, 30px) clamp(16px, 3vw, 40px);
 }
 
-.project-header h2 {
-    margin: 0;
-    font-size: clamp(18px, 2.4vw, 32px);
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 0;
+    color: var(--project-card-base-color);
+    font-size: clamp(13px, 1.2vw, 18px);
     font-weight: 700;
-    line-height: 1;
-    text-transform: uppercase;
-    color: var(--yellow);
+    line-height: 1.1;
+    text-align: center;
+    transition: color .2s ease;
 }
 
-.project-year {
-    font-size: clamp(14px, 1.8vw, 24px);
-    font-weight: 700;
-    color: var(--red);
-    white-space: nowrap;
+.project-card:nth-child(4n + 1),
+.project-card:nth-child(4n) {
+    --project-card-base-color: var(--blue);
 }
 
-.project-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: clamp(24px, 4vw, 48px);
-    align-items: start;
+.project-card:nth-child(4n + 2),
+.project-card:nth-child(4n + 3) {
+    --project-card-base-color: var(--yellow);
 }
 
-.project-image-area {
-    display: grid;
-    place-items: center;
-    aspect-ratio: 2.35 / 1;
-    background: var(--black);
-    border: 2px solid var(--yellow);
-    min-height: 200px;
-    overflow: hidden;
-    padding: 20px;
+.project-card:hover,
+.project-card:focus-visible {
+    color: var(--project-card-hover-color, var(--pink));
 }
 
-.project-image-area img {
+.project-thumbnail {
     display: block;
-    width: 90%;
-    height: 90%;
+    width: auto;
+    max-width: 100%;
+    max-height: 150px;
+    height: auto;
     object-fit: contain;
 }
 
-.placeholder-text {
-    display: grid;
-    place-items: center;
-    font-size: clamp(16px, 2vw, 28px);
-    font-weight: 700;
-    text-align: center;
-    color: var(--yellow);
-    text-transform: uppercase;
-    line-height: 1.2;
-}
-
-.project-info {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: clamp(16px, 2.5vw, 24px);
-}
-
-.info-field {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: clamp(12px, 2vw, 20px);
-    align-items: start;
-}
-
-.info-field label {
-    font-weight: 700;
-    font-size: clamp(12px, 1.3vw, 18px);
-    color: var(--red);
-    white-space: nowrap;
-    padding-top: 3px;
-}
-
-.info-field p {
-    margin: 0;
-    padding: 8px 12px;
-    background: var(--yellow);
-    color: var(--black);
-    font-size: clamp(11px, 1.15vw, 16px);
-    font-weight: 700;
-    min-height: 32px;
-    display: flex;
-    align-items: center;
-    border: 1px solid var(--yellow);
+.project-card--hierofania .project-thumbnail {
+    max-height: 140px;
 }
 
 .year-block {
@@ -156,20 +102,19 @@
     --year-link: var(--black);
     background: var(--year-bg);
     color: var(--year-title);
-    padding: clamp(22px, 3vw, 48px) clamp(12px, 2.2vw, 32px);
+    padding: clamp(10px, 1.4vw, 20px) clamp(10px, 1.8vw, 24px);
 }
 
-/* Tu możesz zmieniać kolory tła, roku i tekstu po rozwinięciu. */
 .year-2026 {
-    --year-bg: transparent;
-    --year-title: var(--black);
-    --year-link: var(--black);
+    --year-bg: var(--green);
+    --year-title: var(--pink);
+    --year-link: var(--pink);
 }
 
 .year-2025 {
-    --year-bg: rgba(255, 255, 0, .52);
+    --year-bg: var(--pink);
     --year-title: var(--green);
-    --year-link: var(--black);
+    --year-link: var(--green);
 }
 
 .year-2024 {
@@ -186,44 +131,36 @@
 
 .year-block h2 {
     margin: 0;
-    font-size: clamp(26px, 3vw, 46px);
+    font-size: clamp(22px, 2.4vw, 36px);
     line-height: .85;
     text-align: center;
     text-decoration: underline;
-    text-decoration-thickness: 5px;
-    text-underline-offset: 7px;
+    text-decoration-thickness: 4px;
+    text-underline-offset: 5px;
 }
 
 .year-projects {
     display: grid;
-    max-height: 0;
-    margin: 0;
+    gap: 0;
+    margin: 10px 0 0;
     padding: 0;
     list-style: none;
-    overflow: hidden;
-    transition: max-height .28s ease, margin-top .28s ease;
-}
-
-.year-block:hover .year-projects,
-.year-block:focus-within .year-projects {
-    max-height: 720px;
-    margin-top: 18px;
 }
 
 .year-projects a {
     display: block;
     color: var(--year-link);
-    font-size: clamp(12px, 1.05vw, 17px);
+    font-size: clamp(11px, .9vw, 14px);
     font-weight: 700;
     line-height: 1.1;
-    padding: 4px 0;
+    padding: 2px 0;
     text-align: left;
-    cursor: pointer;
+    transition: color .2s ease, background-color .2s ease;
 }
 
 .year-projects a:hover,
 .year-projects a:focus-visible {
-    color: var(--red);
+    color: var(--blue);
     background: var(--yellow);
     outline: 0;
 }
@@ -234,22 +171,16 @@
         min-height: 0;
     }
 
-    .years-panel {
-        position: relative;
-        top: 0;
-        min-height: auto;
-    }
-
+    .years-panel,
     .selected-projects {
         min-height: 0;
     }
 
-    .project-content {
-        grid-template-columns: 1fr;
+    .years-panel {
+        grid-template-rows: none;
     }
 
-    .project-image-area {
-        aspect-ratio: auto;
-        min-height: 220px;
+    .project-grid {
+        grid-template-columns: 1fr;
     }
 }

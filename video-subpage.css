@@ -1,0 +1,511 @@
+:root {
+    --yellow: #fff600;
+    --black: #000;
+    --blue: #1f00ff;
+    --red: #ff0b05;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.video-page {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--yellow);
+    font-family: "Courier New", Courier, monospace;
+    background: var(--black) url("projekty/upadek ikony/tło.jpg") center / 100% 100% fixed no-repeat;
+}
+
+body.video-page.pop-icon-page {
+    background-color: var(--black);
+    background-image: url("projekty/upadek ikony/tło.gif");
+    background-size: 358px 358px;
+    background-repeat: repeat;
+}
+
+body.video-page.pop-icon-page::before {
+    background: transparent;
+}
+
+body.video-page.pop-icon-page main {
+    background: var(--black);
+}
+
+body.video-page.girly-page {
+    color: var(--pink);
+    background-color: var(--pink);
+    background-image: url("projekty/upadek ikony/girly girl/tło.png");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body.video-page.girly-page::before {
+    background: transparent;
+}
+
+body.video-page.girly-page main {
+    background: var(--black);
+}
+
+body.video-page.girly-page main {
+    margin-top: 24px;
+}
+
+body.video-page.girly-page .girly-title {
+    width: min(760px, calc(100% - 32px));
+    margin: 0 auto 24px;
+    padding: 0;
+}
+
+body.video-page.girly-page .girly-title img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+body.video-page.girly-page .video-shell {
+    padding: 18px clamp(16px, 3vw, 28px) 20px;
+}
+
+body.video-page.girly-page p {
+    color: var(--pink);
+}
+
+.girly-video {
+    display: block;
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 560 / 315;
+    margin: 16px auto 22px;
+}
+
+.girly-text {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 18px;
+}
+
+.girly-ending-gif {
+    display: block;
+    width: min(420px, 78%);
+    height: auto;
+    margin: 12px auto 18px;
+}
+
+body.video-page.drive-page {
+    color: var(--blue);
+    background-color: var(--blue);
+    background-image: url("projekty/upadek ikony/drive/tło.png");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body.video-page.drive-page::before {
+    background: transparent;
+}
+
+body.video-page.drive-page main {
+    background: var(--black);
+    margin-top: 24px;
+}
+
+body.video-page.drive-page .drive-title {
+    width: min(760px, calc(100% - 32px));
+    margin: 0 auto 24px;
+    padding: 0;
+}
+
+body.video-page.drive-page .drive-title img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+body.video-page.drive-page .video-shell {
+    padding: 18px clamp(16px, 3vw, 28px) 20px;
+}
+
+body.video-page.drive-page p {
+    color: var(--blue);
+}
+
+body.video-page.drive-page .video-nav a,
+body.video-page.drive-page .wp-footer {
+    color: var(--blue);
+}
+
+.drive-video {
+    display: block;
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 560 / 315;
+    margin: 16px auto 22px;
+}
+
+.drive-text {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 18px;
+}
+
+.drive-ending-gif {
+    display: block;
+    width: min(420px, 78%);
+    height: auto;
+    margin: 12px auto 18px;
+}
+
+body.video-page.telezakupy-page,
+body.video-page.yt-merch-page,
+body.video-page.amen-eats-page {
+    color: var(--yellow);
+    background-color: var(--yellow);
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body.video-page.telezakupy-page {
+    background-image: url("projekty/upadek ikony/telezakupy/tło.png");
+}
+
+body.video-page.yt-merch-page {
+    background-image: url("projekty/upadek ikony/jesus yt/tło.png");
+}
+
+body.video-page.amen-eats-page {
+    background-image: url("projekty/upadek ikony/amen eats/tło.png");
+}
+
+body.video-page.telezakupy-page::before,
+body.video-page.yt-merch-page::before,
+body.video-page.amen-eats-page::before {
+    background: transparent;
+}
+
+body.video-page.telezakupy-page main,
+body.video-page.yt-merch-page main,
+body.video-page.amen-eats-page main {
+    background: var(--black);
+    margin-top: 24px;
+}
+
+body.video-page.telezakupy-page main,
+body.video-page.amen-eats-page main {
+    background: var(--yellow);
+}
+
+body.video-page.telezakupy-page .telezakupy-title,
+body.video-page.yt-merch-page .yt-merch-title,
+body.video-page.amen-eats-page .amen-eats-title {
+    width: min(760px, calc(100% - 32px));
+    margin: 0 auto 24px;
+    padding: 0;
+}
+
+body.video-page.telezakupy-page .telezakupy-title img,
+body.video-page.yt-merch-page .yt-merch-title img,
+body.video-page.amen-eats-page .amen-eats-title img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+body.video-page.telezakupy-page .video-shell,
+body.video-page.yt-merch-page .video-shell,
+body.video-page.amen-eats-page .video-shell {
+    padding: 18px clamp(16px, 3vw, 28px) 20px;
+}
+
+body.video-page.telezakupy-page p,
+body.video-page.yt-merch-page p,
+body.video-page.amen-eats-page p {
+    color: var(--yellow);
+}
+
+body.video-page.telezakupy-page p,
+body.video-page.amen-eats-page p {
+    color: var(--black);
+}
+
+body.video-page.yt-merch-page p {
+    color: var(--red);
+}
+
+.telezakupy-video,
+.yt-merch-video,
+.amen-eats-video {
+    display: block;
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 560 / 315;
+    margin: 16px auto 22px;
+}
+
+.telezakupy-text,
+.yt-merch-text,
+.amen-eats-text {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 18px;
+}
+
+.telezakupy-ending-gif,
+.yt-merch-ending-gif,
+.amen-eats-ending-gif {
+    display: block;
+    width: min(420px, 78%);
+    height: auto;
+    margin: 12px auto 18px;
+}
+
+body.video-page.telezakupy-page .video-nav a,
+body.video-page.telezakupy-page .wp-footer,
+body.video-page.amen-eats-page .video-nav a,
+body.video-page.amen-eats-page .wp-footer {
+    color: var(--black);
+}
+
+body.video-page.yt-merch-page .video-nav a,
+body.video-page.yt-merch-page .wp-footer {
+    color: var(--red);
+}
+
+body.video-page.pop-icon-page .pop-icon-title {
+    width: min(900px, calc(100% - 24px));
+    margin: 0 auto;
+    padding: 0 8px;
+}
+
+body.holy-page {
+    min-height: 100vh;
+    min-width: 800px;
+    color: var(--yellow);
+    background: var(--black) url("projekty/upadek ikony/tło.gif") center / 358px 358px repeat;
+}
+
+body.holy-page::before {
+    background: transparent;
+}
+
+body.holy-page main {
+    width: 760px;
+    margin: 24px auto;
+    padding: 18px clamp(12px, 2vw, 22px) 24px;
+    background: var(--black);
+}
+
+body.holy-page .holy-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+body.holy-page .holy-gallery a {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+body.holy-page .holy-gallery a:nth-child(even) img:first-child {
+    order: 2;
+}
+
+body.holy-page .holy-gallery a:nth-child(even) img:last-child {
+    order: 1;
+}
+
+body.holy-page .holy-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+body.holy-page .holy-gallery a:last-child img:first-child {
+    width: 72%;
+    align-self: center;
+    justify-self: center;
+}
+
+body.holy-page .holy-back {
+    display: block;
+    margin-top: 24px;
+    color: var(--yellow);
+    text-decoration: underline;
+}
+
+@media (max-width: 420px) {
+    body.holy-page .holy-gallery {
+        gap: 14px;
+    }
+}
+
+body.video-page.pop-icon-page .pop-icon-title img {
+    display: block;
+    width: 100%;
+    max-height: 250px;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+body.video-page.pop-icon-page .video-shell {
+    padding: 12px clamp(12px, 2vw, 20px) 18px;
+}
+
+.video-page main {
+    width: min(760px, calc(100% - 32px));
+    margin: 0 auto 24px;
+    padding: 0;
+    background: var(--black);
+}
+
+.video-shell {
+    padding: clamp(18px, 3vw, 32px);
+}
+
+.video-title-image {
+    display: block;
+    width: 100%;
+    max-height: 460px;
+    margin: 0 auto 28px;
+    object-fit: contain;
+}
+
+.video-page h1 {
+    margin: 0 0 24px;
+    color: var(--yellow);
+    font-size: clamp(24px, 4vw, 42px);
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.video-page p {
+    margin: 0 auto 24px;
+    color: var(--red);
+    font-size: clamp(14px, 1.15vw, 18px);
+    line-height: 1.55;
+    text-align: justify;
+}
+
+.girly-video,
+.drive-video,
+.telezakupy-video,
+.yt-merch-video,
+.amen-eats-video {
+    width: 106%;
+    margin-left: -3%;
+}
+
+.video-media {
+    display: block;
+    width: 100%;
+    max-height: 620px;
+    margin: 28px auto;
+    object-fit: contain;
+    background: var(--black);
+}
+
+.icon-choice {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.icon-choice a {
+    display: block;
+}
+
+.icon-option {
+    min-width: 0;
+}
+
+.icon-option .icon-character,
+.icon-option .icon-label {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.icon-character-frame {
+    display: block;
+    height: clamp(220px, 30vw, 300px);
+    overflow: hidden;
+}
+
+.icon-character-frame .icon-character {
+    height: auto;
+    max-width: 180px;
+    object-fit: contain;
+    object-position: center top;
+}
+
+.icon-option:first-child .icon-character-frame .icon-character {
+    max-width: 175px;
+}
+
+.icon-option:last-child .icon-character-frame .icon-character {
+    max-width: 150px;
+}
+
+.icon-option .icon-character {
+    width: auto;
+    margin: 0 auto;
+}
+
+.icon-option .icon-label {
+    width: min(220px, 82%);
+    margin: 6px auto 0;
+}
+
+.icon-nav-link {
+    display: block;
+    width: min(180px, 30vw);
+}
+
+.icon-nav-link img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.icon-choice img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.video-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.video-nav a {
+    color: var(--yellow);
+    text-decoration: underline;
+}
+
+.video-page .wp-footer {
+    color: var(--yellow);
+}
+
+@media (max-width: 600px) {
+    .icon-choice {
+        grid-template-columns: 1fr;
+    }
+}

@@ -92,7 +92,7 @@ a {
 
 .nav a {
     color: var(--yellow);
-    font-size: clamp(9px, .82vw, 13px);
+    font-size: 14px;
     font-weight: 700;
     line-height: .8;
     text-align: center;
@@ -178,6 +178,6 @@ main {
     }
 
     .nav a {
-        font-size: clamp(9px, 2.7vw, 13px);
+        font-size: 12px;
     }
 }
